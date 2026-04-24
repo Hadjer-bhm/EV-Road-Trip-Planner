@@ -1,0 +1,11 @@
+node_id, name,        lat,     lon,     node_type, charger_type, power_kw,
+
+# A city example 
+0,       Algiers,     36.737,  3.086,   city,      null,         null, 
+
+# A charging satation exmaple 
+2 , CS_Blida_01, 36.465,  2.831,   charger,   fast,         150     
+
+
+
+

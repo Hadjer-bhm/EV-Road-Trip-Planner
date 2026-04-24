@@ -1,0 +1,28 @@
+node_id, name, lat, lon, node_type, charger_type, power_kw
+0, Showroom MG, 36.82897587111563, 10.202283722250968, charger, medium, 60
+1, Station Agil, 36.83451992305517, 10.222202845933111, charger, slow, 22
+2, Mövenpick Hotel Du Lac Tunis, 36.835465815665515, 10.248846620979407, charger, slow, 11
+3, BYD Showroom, 36.7380919660895, 10.221893425115354, charger, medium, 50
+4, Shell A1 Tunis-Sfax, 36.73332923168846, 10.224416470214237, charger, slow, 22
+5, Résidence Nawar, 36.857579710877985, 10.252513435598871, charger, slow, 22
+6, الطريق الوطنية تونس - المرسى, 36.84922376026216, 10.265912540199224, charger, slow, 7
+7, Audi Ennakl La Goulette, 36.81835117530487, 10.289099465199797, charger, fast, 150
+8, MG MAXI Marsa, 36.8700651377041, 10.308513248096688, charger, medium, 60
+9, Aire de Service TotalEnergies Grombalia, 36.57973680890255, 10.493031491372562, charger, medium, 50
+10, Aire de Service Shell Grombalia, 36.58038602530614, 10.494660660603245, charger, medium, 50
+11, Magic Life Manar, 36.42473905753083, 10.677037952439548, charger, slow, 22
+12, Magic Life Manar 2, 36.42479567842595, 10.678364889433482, charger, slow, 22
+13, Africa Jade Thalasso Hôtel Korba, 36.559696119539936, 10.857744315970422, charger, slow, 11
+14, Shell Sidi Khelifa - Direction Tunis, 36.247161607668616, 10.425836973245396, charger, medium, 50
+15, Mall of Sousse, 35.9032998695984, 10.544724586897246, charger, slow, 22
+16, Mövenpick Resort & Marine Spa Sousse, 35.84295963608389, 10.627171499128508, charger, slow, 22
+17, Total, 35.84049320890155, 10.622152316586835, charger, slow, 22
+18, La Cigale Tabarka Hotel, 36.954322589774534, 8.79228058463707, charger, slow, 11
+19, KIA Monastir, 35.74515159828809, 10.823100786747887, charger, medium, 60
+20, Aire de Service Borjine, 35.568043061409355, 10.612785025111123, charger, slow, 22
+21, Aire de Service El Jem, 35.25743210043021, 10.652192124270755, charger, slow, 22
+22, Route Nationale 1, 34.83899603761557, 10.764692355925376, charger, slow, 22
+23, Station repos Agareb, 34.77263492260646, 10.611341261111761, charger, slow, 22
+24, Municipalité de Sfax, 34.73209689537957, 10.764369402374655, charger, slow, 22
+25, Mövenpick Hotel Sfax, 34.730106652106244, 10.75765409526366, charger, slow, 22
+26, Route Nationale 1, 33.89577579000985, 10.075005711477388, charger, slow, 22

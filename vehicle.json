@@ -1,0 +1,17 @@
+{
+  "name": "Hyundai Ioniq 5 (AWD)",
+  "battery_capacity_kwh": 77.4,
+  "max_range_km": 480,
+
+  "consumption_wh_per_km": {
+    "highway_120": 185,
+    "national_90": 160,
+    "urban_50": 140
+  },
+
+
+  "min_battery_pct": 10,
+  "target_charge_pct": 80 ,
+  
+  "max_charging_power_kw": 220
+}

@@ -1,0 +1,7 @@
+edge_id, from_node, to_node, distance_km, road_type,  speed_kmh
+# An edge example 
+0,       0,         1,       47,          highway,    120,       
+
+# speed_kmh :
+# average speed on that road type. Highway = 120, national = 90, urban = 50.
+# Used to compute travel_time = distance / speed.
