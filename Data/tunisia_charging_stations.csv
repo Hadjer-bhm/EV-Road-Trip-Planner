@@ -1,5 +1,5 @@
 node_id, name, lat, lon, node_type, charger_type, power_kw
-0, Showroom MG, 36.82897587111563, 10.202283722250968, charger, medium, 60
+0, Showroom MG, 36.82897587111563, 10.202283722250968, charger, medium, 60   
 1, Station Agil, 36.83451992305517, 10.222202845933111, charger, slow, 22
 2, Mövenpick Hotel Du Lac Tunis, 36.835465815665515, 10.248846620979407, charger, slow, 11
 3, BYD Showroom, 36.7380919660895, 10.221893425115354, charger, medium, 50
