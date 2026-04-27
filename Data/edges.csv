@@ -1,6 +1,5 @@
 edge_id, from_node, to_node,  distance_km, road_type,  speed_kmh
 # An edge example 
-0,       0,         1,       47,          highway,    120,       
 0,0,1,47,national,90
 1,49,42,68,national,90
 2,49,50,58.5,national,90
@@ -115,7 +114,9 @@ edge_id, from_node, to_node,  distance_km, road_type,  speed_kmh
 111,16,38,63.1,national,90
 112,17,38,63.3,national,90
 113,18,38,41.4,national,90
-
+114,10,46,107,national,90
+115,14,46,62.6,national,90
+116,46,14,62.6,national,90
 
 
 
