@@ -11,7 +11,7 @@
 
 
   "min_battery_pct": 10,
-  "target_charge_pct": 80 ,
+  "target_charge_pct": 80,
   
   "max_charging_power_kw": 220
 }
