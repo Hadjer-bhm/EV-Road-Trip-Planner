@@ -1,4 +1,4 @@
-node_id, name,        lat,     lon,     location_type, charger_type, power_kw,
+location_id, name,        lat,     lon,     location_type, charger_type, power_kw,
 
 # A city example 
 0,       Algiers,     36.737,  3.086,   city,      null,         null, 
