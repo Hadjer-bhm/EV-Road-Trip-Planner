@@ -216,7 +216,7 @@ edge_id, from_node, to_node,  distance_km, road_type,  speed_kmh
 213,8,6,8.6,highway,120
 214,8,29,2.6,urban,50
 215,8,59,53.8,highway,120
-216,8,50,43.4,                             urban,50
+216,8,50,43.4,urban,50
 217,8,39,19.1,highway,120
 218,8,28,121,urban,50
 219,8,9,38.9,highway,120
