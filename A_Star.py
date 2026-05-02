@@ -187,11 +187,13 @@ def astar(start_id: int, goal_id: int,
             new_g = current.g_cost + drive_time
             new_km = cur_km + dist
 
+            event_type = "destination" if nb_id == goal_id else "waypoint"
+
             new_events = current.events + [{
-                "node_id": nb_id,
-                "event": "waypoint",
-                "battery": bat_after_drive,
-                "cum_km": new_km,
+                "node_id" : nb_id,
+                "event"   : event_type,
+                "battery" : bat_after_drive,
+                "cum_km"  : new_km,
             }]
 
             #  Charging
@@ -357,7 +359,7 @@ def plot_battery_profile(result: dict, title: str = "Battery Profile"):
         elif lbl == "start":
             ax.scatter(x, y, color="#ffffff", s=120, zorder=5, marker="o")
         elif lbl == "destination":
-            ax.scatter(x, y, color="#ffd700", s=150, zorder=5, marker="★")
+            ax.scatter(x, y, color="#ffd700", s=150, zorder=5, marker="*")
 
     ax.set_xlim(0, max(xs) * 1.05)
     ax.set_ylim(0, 105)
