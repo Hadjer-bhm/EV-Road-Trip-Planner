@@ -4,9 +4,9 @@
   "max_range_km": 480,
 
   "consumption_wh_per_km": {
-    "highway_120": 185,
-    "national_90": 160,
-    "urban_50": 140
+    "highway": 185,
+    "national": 160,
+    "urban": 140
   },
 
 
