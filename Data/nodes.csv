@@ -1,13 +1,13 @@
 node_id, name, lat, lon, node_type, charger_type, power_kw
-0,Electric Vehicle Charging Station, 35.94632704742106, 8.85807018699252, charger, slow, 3
-1,Porsche Destination Charging Station,36.942323278160565, 10.252401472674228, charger, medium, 11
-2, Porsche Destination Charging Station, 36.9279322128355, 10.27388277712303, charger, medium, 11
-3, Porsche Destination Charging Station, 36.83541510036865, 10.20970119476526, charger, medium, 11
-4, Porsche Destination Charging Station, 36.87359957370029, 10.3435723213875, charger, medium, 11
-5, TotalEnergies Charging Stations,36.84953885029565,10.266033038883537, charger , medium, 40
-6, Porsche Destination Charging Station, 36.80188846327424, 10.189722229672237, charger, medium, 11
-7, Porsche Destination Charging Station,36.833109575851154, 10.160291750801006, charger, medium, 11
-8, Electric Vehicle Charging Station, 36.733429029597865, 10.224840313655134, charger, slow, 3
+0,Electric Vehicle CS, 35.94632704742106, 8.85807018699252, charger, slow, 3
+1,Porsche Destination CS,36.942323278160565, 10.252401472674228, charger, medium, 11
+2, Porsche Destination CS, 36.9279322128355, 10.27388277712303, charger, medium, 11
+3, Porsche Destination CS, 36.83541510036865, 10.20970119476526, charger, medium, 11
+4, Porsche Destination CS, 36.87359957370029, 10.3435723213875, charger, medium, 11
+5, TotalEnergies CS,36.84953885029565,10.266033038883537, charger , medium, 40
+6, Porsche Destination CS, 36.80188846327424, 10.189722229672237, charger, medium, 11
+7, Porsche Destination CS,36.833109575851154, 10.160291750801006, charger, medium, 11
+8, Electric Vehicle CS, 36.733429029597865, 10.224840313655134, charger, slow, 3
 9, Aire de Service TotalEnergies Grombalia, 36.57973680890255, 10.493031491372562, charger, medium, 50
 10, Aire de Service Shell Grombalia, 36.58038602530614, 10.494660660603245, charger, medium, 50
 11, Magic Life Manar, 36.42473905753083, 10.677037952439548, charger, slow, 22
