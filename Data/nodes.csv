@@ -1,64 +1,95 @@
-node_id, name, lat, lon, node_type, charger_type, power_kw
-0,Electric Vehicle Charging Station, 35.94632704742106, 8.85807018699252, charger, slow, 3
-1,Porsche Destination Charging Station,36.942323278160565, 10.252401472674228, charger, medium, 11
-3, Porsche Destination Charging Station, 36.83541510036865, 10.20970119476526, charger, medium, 11
-2, Porsche Destination Charging Station, 36.9279322128355, 10.27388277712303, charger, medium, 11
-4, Porsche Destination Charging Station, 36.87359957370029, 10.3435723213875, charger, medium, 11
-5, TotalEnergies Charging Stations,36.84953885029565,10.266033038883537, charger , medium, 40
-6, Porsche Destination Charging Station, 36.80188846327424, 10.189722229672237, charger, medium, 11
-7, Porsche Destination Charging Station,36.833109575851154, 10.160291750801006, charger, medium, 11
-8, Electric Vehicle Charging Station, 36.733429029597865, 10.224840313655134, charger, slow, 3
-9, Aire de Service TotalEnergies Grombalia, 36.57973680890255, 10.493031491372562, charger, medium, 50
-10, Aire de Service Shell Grombalia, 36.58038602530614, 10.494660660603245, charger, medium, 50
-11, Magic Life Manar, 36.42473905753083, 10.677037952439548, charger, slow, 22
-12, Magic Life Manar 2, 36.42479567842595, 10.678364889433482, charger, slow, 22
-13, Africa Jade Thalasso Hôtel Korba, 36.559696119539936, 10.857744315970422, charger, slow, 11
-14, Shell Sidi Khelifa - Direction Tunis, 36.247161607668616, 10.425836973245396, charger, medium, 50
-15, Mall of Sousse, 35.9032998695984, 10.544724586897246, charger, slow, 22
-16, Mövenpick Resort & Marine Spa Sousse, 35.84295963608389, 10.627171499128508, charger, slow, 22
-17, Total, 35.84049320890155, 10.622152316586835, charger, slow, 22
-18, La Cigale Tabarka Hotel, 36.954322589774534, 8.79228058463707, charger, slow, 11
-19, KIA Monastir, 35.74515159828809, 10.823100786747887, charger, medium, 60
-20, Aire de Service Borjine, 35.568043061409355, 10.612785025111123, charger, slow, 22
-21, Aire de Service El Jem, 35.25743210043021, 10.652192124270755, charger, slow, 22
-22, Route Nationale 1, 34.83899603761557, 10.764692355925376, charger, slow, 22
-23, Station repos Agareb, 34.77263492260646, 10.611341261111761, charger, slow, 22
-24, Municipalité de Sfax, 34.73209689537957, 10.764369402374655, charger, slow, 22
-25, Mövenpick Hotel Sfax, 34.730106652106244, 10.75765409526366, charger, slow, 22
-26, Route Nationale 1, 33.89577579000985, 10.075005711477388, charger, slow, 22
-27,Ariana,36.86250,10.19556,city,,
-28,Beja,36.73333,9.18333,city,,
-29,Ben Arous,36.75333,10.2222,city,,
-30,Bizerte,37.29000,9.87000,city,,
-31,Gabes,33.88333,10.11667,city,,
-32,Gafsa,34.42500,8.78417,city,,
-33,Jendouba,36.50111,8.77944,city,,
-34,Kairouan,35.68000,10.10000,city,,
-35,Kasserine,35.18000,8.83000,city,,
-36,Kebili,33.70194,8.97361,city,,
-37,Le Kef,36.19000,8.71000,city,,
-38,Mahdia,35.52000,11.07000,city,,
-39,Manouba,36.80778,10.10111,city,,
-40,Medenine,33.35000,10.49000,city,,
-41,Monastir,35.79000,10.82000,city,,
-42,Nabeul,36.45000,10.73333,city,,
-43,Sfax,34.74056,10.76028,city,,
-44,Sidi Bouzid,35.04028,9.49361,city,,
-45,Silyana,36.08333,9.36667,city,,
-46,Sousse,35.82556,10.64111,city,,
-47,Tataouine,32.93333,10.45000,city,,
-48,Tozeur,33.93000,8.13000,city,,
-49,Tunis,36.80278,10.17972,city,,
-50,Zaghouan,36.40000,10.14000,city,,
-51,Hammamet,36.4,10.61667,city,,
-52,El Haouaria,37.05,11.01667,city,,
-53,Zarzis,33.43775,11.02593,city,,
-54,Menzel Bourguiba,37.14324,9.7846,city,,
-55,La Marsa,36.87639,10.32528,city,,
-56,Tabarka,36.94961,8.75547,city,,
-57,Chebba,35.23654,11.11333,city,,
-58,Kelibia,36.84654,11.08930,city,,
-59,Korbous,36.816285,10.568926,city,,
-60,Erritiba,36.885665,10.767134,city,,
-
-
+node_id,name,lat,lon,node_type,charger_type,power_kw
+0,Electric Vehicle Charging Station,35.94632704742106,8.85807018699252,charger,slow,3
+1,Porsche Destination Charging Station,36.942323278160565,10.252401472674228,charger,medium,11
+2,Porsche Destination Charging Station,36.9279322128355,10.27388277712303,charger,medium,11
+3,Porsche Destination Charging Station,36.83541510036865,10.20970119476526,charger,medium,11
+4,Porsche Destination Charging Station,36.87359957370029,10.3435723213875,charger,medium,11
+5,TotalEnergies Charging Stations,36.84953885029565,10.266033038883537,charger,medium,40
+6,Porsche Destination Charging Station,36.80188846327424,10.189722229672237,charger,medium,11
+7,Porsche Destination Charging Station,36.833109575851154,10.160291750801006,charger,medium,11
+8,Electric Vehicle Charging Station,36.733429029597865,10.224840313655134,charger,slow,3
+9,Aire de Service TotalEnergies Grombalia,36.57973680890255,10.493031491372562,charger,medium,50
+10,Aire de Service Shell Grombalia,36.58038602530614,10.494660660603245,charger,medium,50
+11,Magic Life Manar,36.42473905753083,10.677037952439548,charger,slow,22
+12,Magic Life Manar 2,36.42479567842595,10.678364889433482,charger,slow,22
+13,Africa Jade Thalasso Hôtel Korba,36.559696119539936,10.857744315970422,charger,slow,11
+14,Shell Sidi Khelifa - Direction Tunis,36.247161607668616,10.425836973245396,charger,medium,50
+15,Mall of Sousse,35.9032998695984,10.544724586897246,charger,slow,22
+16,Mövenpick Resort & Marine Spa Sousse,35.84295963608389,10.627171499128508,charger,slow,22
+17,Total,35.84049320890155,10.622152316586835,charger,slow,22
+18,La Cigale Tabarka Hotel,36.954322589774534,8.79228058463707,charger,slow,11
+19,KIA Monastir,35.74515159828809,10.823100786747887,charger,medium,60
+20,Aire de Service Borjine,35.568043061409355,10.612785025111123,charger,slow,22
+21,Aire de Service El Jem,35.25743210043021,10.652192124270755,charger,slow,22
+22,Route Nationale 1,34.83899603761557,10.764692355925376,charger,slow,22
+23,Station repos Agareb,34.77263492260646,10.611341261111761,charger,slow,22
+24,Municipalité de Sfax,34.73209689537957,10.764369402374655,charger,slow,22
+25,Mövenpick Hotel Sfax,34.730106652106244,10.75765409526366,charger,slow,22
+26,Route Nationale 1,33.89577579000985,10.075005711477388,charger,slow,22
+27,88 Av. Khaled Ibn El Walid - Marsa,36.870065,10.308513,charger,fast_dc,60
+28,5 Rue Sidi Zid - Jardins de l'Aouina - Tunis,36.85758,10.252513,charger,medium_ac,22
+29,Rue du Lac Huron - Les Berges du Lac - Tunis,36.835466,10.248847,charger,medium_ac,22
+30,Autoroute Marsa GP9 - Tunis,36.83452,10.222203,charger,medium_ac,22
+31,Impasse 6 Rue 8612 - Charguia 1 - Tunis,36.828976,10.202284,charger,fast_dc,60
+32,شارع جودة الحياة - حلق الوادي - Tunis,36.818351,10.289099,charger,ultra_fast_dc,150
+33,Rue Al Harir - Zone Industrielle - Ben Arous,36.738092,10.221893,charger,fast_dc,50
+34,Route GP1 - Matmata - Gabès,33.544889,9.971342,charger,medium_ac,22
+35,Centre Ville - Médenine,33.354721,10.505487,charger,medium_ac,22
+36,Route Zarzis - Médenine,33.503912,11.112345,charger,fast_dc,50
+37,Zone Touristique - Djerba,33.807598,10.992421,charger,fast_dc,60
+38,Aéroport Djerba,33.875031,10.775475,charger,fast_dc,60
+39,Route Tataouine,32.929673,10.451768,charger,medium_ac,22
+40,Centre Tataouine,32.926813,10.448112,charger,fast_dc,50
+41,Douz Centre,33.455281,9.020112,charger,medium_ac,22
+42,Route Douz,33.704533,8.965221,charger,fast_dc,50
+43,Tozeur Centre,33.919683,8.133521,charger,fast_dc,60
+44,Aéroport Tozeur,33.939722,8.110556,charger,medium_ac,22
+45,Route Kebili-Tozeur,33.650221,8.540112,charger,fast_dc,50
+46,El Hamma,33.891245,9.796532,charger,medium_ac,22
+47,Skhira,34.296782,10.060432,charger,fast_dc,50
+48,Ariana,36.86250,10.19556,city,none,0
+49,Beja,36.73333,9.18333,city,none,0
+50,Ben Arous,36.75333,10.2222,city,none,0
+51,Bizerte,37.29000,9.87000,city,none,0
+52,Gabes,33.88333,10.11667,city,none,0
+53,Gafsa,34.42500,8.78417,city,none,0
+54,Jendouba,36.50111,8.77944,city,none,0
+55,Kairouan,35.68000,10.10000,city,none,0
+56,Kasserine,35.18000,8.83000,city,none,0
+57,Kebili,33.70194,8.97361,city,none,0
+58,Le Kef,36.19000,8.71000,city,none,0
+59,Mahdia,35.52000,11.07000,city,none,0
+60,Manouba,36.80778,10.10111,city,none,0
+61,Medenine,33.35000,10.49000,city,none,0
+62,Monastir,35.79000,10.82000,city,none,0
+63,Nabeul,36.45000,10.73333,city,none,0
+64,Sfax,34.74056,10.76028,city,none,0
+65,Sidi Bouzid,35.04028,9.49361,city,none,0
+66,Silyana,36.08333,9.36667,city,none,0
+67,Sousse,35.82556,10.64111,city,none,0
+68,Tataouine,32.93333,10.45000,city,none,0
+69,Tozeur,33.93000,8.13000,city,none,0
+70,Tunis,36.80278,10.17972,city,none,0
+71,Zaghouan,36.40000,10.14000,city,none,0
+72,Hammamet,36.4,10.61667,city,none,0
+73,El Haouaria,37.05,11.01667,city,none,0
+74,Zarzis,33.43775,11.02593,city,none,0
+75,Menzel Bourguiba,37.14324,9.7846,city,none,0
+76,La Marsa,36.87639,10.32528,city,none,0
+77,Tabarka,36.94961,8.75547,city,none,0
+78,Chebba,35.23654,11.11333,city,none,0
+79,Kelibia,36.84654,11.08930,city,none,0
+80,Korbous,36.816285,10.568926,city,none,0
+81,Erritiba,36.885665,10.767134,city,none,0
+82,Douz,33.4663,9.0203,city,none,0
+83,Djerba,33.8076,10.9920,city,none,0
+84,Mareth,33.6406,10.2833,city,none,0
+85,Zarzis,33.5039,11.1122,city,none,0
+86,Ben Gardane,33.1378,11.2197,city,none,0
+87,Ghomrassen,33.0639,10.3317,city,none,0
+88,Remada,32.3167,10.4000,city,none,0
+89,El Faouar,33.1000,8.9333,city,none,0
+90,Nefta,33.8736,7.8770,city,none,0
+91,Metlaoui,34.3200,8.4000,city,none,0
+92,Redeyef,34.3827,8.1555,city,none,0
+93,Mides,34.3950,7.9280,city,none,0
