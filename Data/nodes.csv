@@ -1,13 +1,13 @@
 node_id, name, lat, lon, node_type, charger_type, power_kw
-0, Showroom MG, 36.82897587111563, 10.202283722250968, charger, medium, 60   
-1, Station Agil, 36.83451992305517, 10.222202845933111, charger, slow, 22
-2, Porsche Destination Charging Station, 36.83541510036865, 10.20970119476526, charger, medium, 11
-3, BYD Showroom, 36.7380919660895, 10.221893425115354, charger, medium, 50
-4, Shell A1 Tunis-Sfax, 36.73332923168846, 10.224416470214237, charger, slow, 22
-5, Résidence Nawar, 36.857579710877985, 10.252513435598871, charger, slow, 22
-6, الطريق الوطنية تونس - المرسى, 36.84922376026216, 10.265912540199224, charger, slow, 7
-7, Audi Ennakl La Goulette, 36.81835117530487, 10.289099465199797, charger, fast, 150
-8, MG MAXI Marsa, 36.8700651377041, 10.308513248096688, charger, medium, 60
+0,Electric Vehicle Charging Station, 35.94632704742106, 8.85807018699252, charger, slow, 3
+1,Porsche Destination Charging Station,36.942323278160565, 10.252401472674228, charger, medium, 11
+3, Porsche Destination Charging Station, 36.83541510036865, 10.20970119476526, charger, medium, 11
+2, Porsche Destination Charging Station, 36.9279322128355, 10.27388277712303, charger, medium, 11
+4, Porsche Destination Charging Station, 36.87359957370029, 10.3435723213875, charger, medium, 11
+5, TotalEnergies Charging Stations,36.84953885029565,10.266033038883537, charger , medium, 40
+6, Porsche Destination Charging Station, 36.80188846327424, 10.189722229672237, charger, medium, 11
+7, Porsche Destination Charging Station,36.833109575851154, 10.160291750801006, charger, medium, 11
+8, Electric Vehicle Charging Station, 36.733429029597865, 10.224840313655134, charger, slow, 3
 9, Aire de Service TotalEnergies Grombalia, 36.57973680890255, 10.493031491372562, charger, medium, 50
 10, Aire de Service Shell Grombalia, 36.58038602530614, 10.494660660603245, charger, medium, 50
 11, Magic Life Manar, 36.42473905753083, 10.677037952439548, charger, slow, 22
@@ -60,3 +60,5 @@ node_id, name, lat, lon, node_type, charger_type, power_kw
 58,Kelibia,36.84654,11.08930,city,,
 59,Korbous,36.816285,10.568926,city,,
 60,Erritiba,36.885665,10.767134,city,,
+
+
