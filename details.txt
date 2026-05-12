@@ -38,9 +38,9 @@ NOTE : YOU CAN ADD OTHER THINGS IF U FEEL LIKE THEY ARE NEEDED BUT TELL US SO WE
   Computation    : 843.21 ms how much time the algorithm takes 
 
 
-NODE        EVENT              BATTERY%   KM
+NODE        EVENT             BATTERY%   KM
 ------------------------------------------------
-0           start              80%        0
+0           start             80%        0
 1           waypoint          72%        45
 3           waypoint          61%        120
 3           arrive_charger    20%        120
@@ -50,5 +50,3 @@ NODE        EVENT              BATTERY%   KM
 15          arrive_charger    12%        420
 15          depart_charger    80%        420
 22          destination       55%        612
-
-

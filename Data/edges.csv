@@ -1,4 +1,4 @@
-edge_id, from_node, to_node,  distance_km, road_type,  speed_kmh
+edge_id,from_node,to_node,distance_km,road_type,speed_kmh
 0,0,37,40.6, urban,50
 1,49,42,68,national,90
 2,49,50,58.5,national,90
@@ -250,3 +250,29 @@ edge_id, from_node, to_node,  distance_km, road_type,  speed_kmh
 248,9,8,38.9,highway,120
 249,14,8,76.9,highway,120
 250,45,8,137,urban,50
+251,26,31,5.2,urban,50
+252,31,26,5.2,urban,50
+253,31,40,75,national,90
+254,40,31,75,national,90
+255,31,36,100,national,90
+256,36,31,100,national,90
+257,40,47,70,national,90
+258,47,40,70,national,90
+259,40,53,60,national,90
+260,53,40,60,national,90
+261,36,48,110,national,90
+262,48,36,110,national,90
+263,48,32,100,national,90
+264,32,48,100,national,90
+265,31,43,150,highway,120
+266,43,31,150,highway,120
+267,43,21,50,national,90
+268,21,43,50,national,90
+269,21,20,35,national,90
+270,20,21,35,national,90
+271,20,46,30,national,90
+272,46,20,30,national,90
+273,47,53,80,national,90
+274,53,47,80,national,90
+275,31,32,120,national,90
+276,32,31,120,national,90
