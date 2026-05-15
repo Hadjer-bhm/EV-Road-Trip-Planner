@@ -1,13 +1,13 @@
 node_id,name,lat,lon,node_type,charger_type,power_kw
-0, Electric Vehicle CS, 35.94632704742106, 8.85807018699252, charger, slow, 3
-1, Porsche Destination CS,36.942323278160565, 10.252401472674228, charger, slow, 11
-2, Porsche Destination CS, 36.9279322128355, 10.27388277712303, charger, slow, 11
-3, Porsche Destination CS, 36.83541510036865, 10.20970119476526, charger, slow, 11
-4, Porsche Destination CS, 36.87359957370029, 10.3435723213875, charger, slow, 11
+0, Electric Vehicle CS 1, 35.94632704742106, 8.85807018699252, charger, slow, 3
+1, Porsche Destination CS 1,36.942323278160565, 10.252401472674228, charger, slow, 11
+2, Porsche Destination CS 2, 36.9279322128355, 10.27388277712303, charger, slow, 11
+3, Porsche Destination CS 3, 36.83541510036865, 10.20970119476526, charger, slow, 11
+4, Porsche Destination CS 4, 36.87359957370029, 10.3435723213875, charger, slow, 11
 5, TotalEnergies CS,36.84953885029565,10.266033038883537, charger , medium, 40
-6, Porsche Destination CS, 36.80188846327424, 10.189722229672237, charger, slow, 11
-7, Porsche Destination CS,36.833109575851154, 10.160291750801006, charger, slow, 11
-8, Electric Vehicle CS, 36.733429029597865, 10.224840313655134, charger, slow, 3
+6, Porsche Destination CS 5, 36.80188846327424, 10.189722229672237, charger, slow, 11
+7, Porsche Destination CS 6,36.833109575851154, 10.160291750801006, charger, slow, 11
+8, Electric Vehicle CS 2, 36.733429029597865, 10.224840313655134, charger, slow, 3
 9, Aire de Service TotalEnergies Grombalia, 36.57973680890255, 10.493031491372562, charger, medium, 50
 10, Aire de Service Shell Grombalia, 36.58038602530614, 10.494660660603245, charger, medium, 50
 11, Magic Life Manar, 36.42473905753083, 10.677037952439548, charger, slow, 22
@@ -50,13 +50,3 @@ node_id,name,lat,lon,node_type,charger_type,power_kw
 48,Tozeur,33.93000,8.13000,city,,
 49,Tunis,36.80278,10.17972,city,,
 50,Zaghouan,36.40000,10.14000,city,,
-51,Hammamet,36.4,10.61667,city,,
-52,El Haouaria,37.05,11.01667,city,,
-53,Zarzis,33.43775,11.02593,city,,
-54,Menzel Bourguiba,37.14324,9.7846,city,,
-55,La Marsa,36.87639,10.32528,city,,
-56,Tabarka,36.94961,8.75547,city,,
-57,Chebba,35.23654,11.11333,city,,
-58,Kelibia,36.84654,11.08930,city,,
-59,Korbous,36.816285,10.568926,city,,
-60,Erritiba,36.885665,10.767134,city,,
