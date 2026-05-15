@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_fe636c9ef40ee173111011cb854c513e {
+                #map_34e1da9353718bf7d65c088487396962 {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -60,11 +60,11 @@
                 min-width: 340px;">
         <b style="font-size:14px;">📊 Comparison Summary</b><br><br>
         <span style="color:#00d4ff;"><b>BFS :</b></span>
-            890.3 km | 23h 42min | 5 stop(s) | 552350 nodes<br><br>
+            268.1 km | 2h 42min | 1 stop(s) | 10 nodes<br><br>
         <span style="color:#00ff88;"><b>A*&nbsp; :</b></span>
-            880.8 km | 16h 12min | 3 stop(s) | 25730 nodes<br><br>
+            277.0 km | 2h 18min | 0 stop(s) | 6 nodes<br><br>
         <span style="color:#ff6600;"><b>GBFS:</b></span>
-            908.7 km | 20h 46min | 3 stop(s) | 26 nodes<br>
+            277.0 km | 2h 18min | 0 stop(s) | 3 nodes<br>
     </div>
     
     
@@ -82,16 +82,16 @@
     </div>
     
     
-            <div class="folium-map" id="map_fe636c9ef40ee173111011cb854c513e" ></div>
+            <div class="folium-map" id="map_34e1da9353718bf7d65c088487396962" ></div>
         
 </body>
 <script>
     
     
-            var map_fe636c9ef40ee173111011cb854c513e = L.map(
-                "map_fe636c9ef40ee173111011cb854c513e",
+            var map_34e1da9353718bf7d65c088487396962 = L.map(
+                "map_34e1da9353718bf7d65c088487396962",
                 {
-                    center: [35.50859669366802, 10.251419490011434],
+                    center: [35.85375348298505, 10.481698460782209],
                     crs: L.CRS.EPSG3857,
                     ...{
   "zoom": 8,
@@ -106,7 +106,7 @@
 
         
     
-            var tile_layer_58ab7d7e297684c1d0f0e66e5e044ec0 = L.tileLayer(
+            var tile_layer_e3259c4f1490e298046d0fea68230d87 = L.tileLayer(
                 "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
                 {
   "minZoom": 0,
@@ -123,22 +123,22 @@
             );
         
     
-            tile_layer_58ab7d7e297684c1d0f0e66e5e044ec0.addTo(map_fe636c9ef40ee173111011cb854c513e);
+            tile_layer_e3259c4f1490e298046d0fea68230d87.addTo(map_34e1da9353718bf7d65c088487396962);
         
     
-            var feature_group_ca8101ca899e56eb408243d3c0188874 = L.featureGroup(
+            var feature_group_c96f6b6f5f092c415dcc982181dfc282 = L.featureGroup(
                 {
 }
             );
         
     
-            var poly_line_0e9826969afa19424de0b7bd3bd833d0 = L.polyline(
-                [[37.29, 9.87], [36.8625, 10.19556], [36.80278, 10.17972], [36.80188846327424, 10.189722229672237], [36.733429029597865, 10.224840313655134], [36.73333, 9.18333], [36.4, 10.14], [35.9032998695984, 10.544724586897246], [34.74056, 10.76028], [33.88333, 10.11667], [33.89577579000985, 10.075005711477388], [33.88333, 10.11667], [33.89577579000985, 10.075005711477388], [33.88333, 10.11667], [33.35, 10.49], [32.93333, 10.45]],
+            var poly_line_6bd5392bd828b8212ee3a7fd68fdf135 = L.polyline(
+                [[36.80278, 10.17972], [36.247161607668616, 10.425836973245396], [34.74056, 10.76028]],
                 {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#00d4ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 6}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
+            ).addTo(feature_group_c96f6b6f5f092c415dcc982181dfc282);
         
     
-            poly_line_0e9826969afa19424de0b7bd3bd833d0.bindTooltip(
+            poly_line_6bd5392bd828b8212ee3a7fd68fdf135.bindTooltip(
                 `<div>
                      BFS route
                  </div>`,
@@ -148,14 +148,14 @@
             );
         
     
-            var marker_9f223592588b04810d099093d77f932c = L.marker(
-                [37.29, 9.87],
+            var marker_9f10f79b04c40892cbcd4a9e90a3f0af = L.marker(
+                [36.80278, 10.17972],
                 {
 }
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
+            ).addTo(feature_group_c96f6b6f5f092c415dcc982181dfc282);
         
     
-            var icon_dd2ebfb046b90f68eba73ddf10b2d31b = L.AwesomeMarkers.icon(
+            var icon_56a732ef24bbd0a712b469c958485e7e = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -166,26 +166,26 @@
             );
         
     
-        var popup_8f10ca75db78704e8bc0fd0afded9068 = L.popup({
+        var popup_49e94c1f71aa84d013d6ad73adbe242a = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_6a50fb81237afef41a73f21a96f4d33e = $(`<div id="html_6a50fb81237afef41a73f21a96f4d33e" style="width: 100.0%; height: 100.0%;"><b>🟢 START</b><br>bizerte</div>`)[0];
-                popup_8f10ca75db78704e8bc0fd0afded9068.setContent(html_6a50fb81237afef41a73f21a96f4d33e);
+                var html_d52dc29b6393e9325b6d7338ac9b4f96 = $(`<div id="html_d52dc29b6393e9325b6d7338ac9b4f96" style="width: 100.0%; height: 100.0%;"><b>🟢 START</b><br>tunis</div>`)[0];
+                popup_49e94c1f71aa84d013d6ad73adbe242a.setContent(html_d52dc29b6393e9325b6d7338ac9b4f96);
             
         
 
-        marker_9f223592588b04810d099093d77f932c.bindPopup(popup_8f10ca75db78704e8bc0fd0afded9068)
+        marker_9f10f79b04c40892cbcd4a9e90a3f0af.bindPopup(popup_49e94c1f71aa84d013d6ad73adbe242a)
         ;
 
         
     
     
-            marker_9f223592588b04810d099093d77f932c.bindTooltip(
+            marker_9f10f79b04c40892cbcd4a9e90a3f0af.bindTooltip(
                 `<div>
-                     START: bizerte
+                     START: tunis
                  </div>`,
                 {
   "sticky": true,
@@ -193,1029 +193,17 @@
             );
         
     
-                marker_9f223592588b04810d099093d77f932c.setIcon(icon_dd2ebfb046b90f68eba73ddf10b2d31b);
+                marker_9f10f79b04c40892cbcd4a9e90a3f0af.setIcon(icon_56a732ef24bbd0a712b469c958485e7e);
             
     
-            var circle_marker_ac7b64e3ea51d6e87536090c5a0b405a = L.circleMarker(
-                [36.8625, 10.19556],
-                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00d4ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
-        
-    
-        var popup_76cfb347f1cc36077760cff7d3007ffe = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_5ecb72fabda142281010afdb75920f7a = $(`<div id="html_5ecb72fabda142281010afdb75920f7a" style="width: 100.0%; height: 100.0%;"><b>🏙️ ariana</b><br>Algorithm: BFS</div>`)[0];
-                popup_76cfb347f1cc36077760cff7d3007ffe.setContent(html_5ecb72fabda142281010afdb75920f7a);
-            
-        
-
-        circle_marker_ac7b64e3ea51d6e87536090c5a0b405a.bindPopup(popup_76cfb347f1cc36077760cff7d3007ffe)
-        ;
-
-        
-    
-    
-            circle_marker_ac7b64e3ea51d6e87536090c5a0b405a.bindTooltip(
-                `<div>
-                     ariana
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_a3d0240a46130c59d62e3ac1de384d67 = L.circleMarker(
-                [36.80278, 10.17972],
-                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00d4ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
-        
-    
-        var popup_1675a5684aa9f29a49d51fcba7b08d2e = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_28c09d6ecb83a23757d33090c07ac82c = $(`<div id="html_28c09d6ecb83a23757d33090c07ac82c" style="width: 100.0%; height: 100.0%;"><b>🏙️ tunis</b><br>Algorithm: BFS</div>`)[0];
-                popup_1675a5684aa9f29a49d51fcba7b08d2e.setContent(html_28c09d6ecb83a23757d33090c07ac82c);
-            
-        
-
-        circle_marker_a3d0240a46130c59d62e3ac1de384d67.bindPopup(popup_1675a5684aa9f29a49d51fcba7b08d2e)
-        ;
-
-        
-    
-    
-            circle_marker_a3d0240a46130c59d62e3ac1de384d67.bindTooltip(
-                `<div>
-                     tunis
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_ea3973c8448218d11915642f2c5d2633 = L.marker(
-                [36.80188846327424, 10.189722229672237],
-                {
-}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
-        
-    
-            var icon_79b78d09b83443bd8284bfdd85b1b1dd = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_aea97f3b3d492fadcc2e8d56065a8877 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_e59cae597ee88251aa15ad615f54573d = $(`<div id="html_e59cae597ee88251aa15ad615f54573d" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: porsche destination cs 5<br>Type: slow<br>Power: 11.0 kW<br>Used by: BFS</div>`)[0];
-                popup_aea97f3b3d492fadcc2e8d56065a8877.setContent(html_e59cae597ee88251aa15ad615f54573d);
-            
-        
-
-        marker_ea3973c8448218d11915642f2c5d2633.bindPopup(popup_aea97f3b3d492fadcc2e8d56065a8877)
-        ;
-
-        
-    
-    
-            marker_ea3973c8448218d11915642f2c5d2633.bindTooltip(
-                `<div>
-                     ⚡ porsche destination cs 5 (11.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_ea3973c8448218d11915642f2c5d2633.setIcon(icon_79b78d09b83443bd8284bfdd85b1b1dd);
-            
-    
-            var marker_6ee898710bc9464a6512adb94e6d0c7f = L.marker(
-                [36.733429029597865, 10.224840313655134],
-                {
-}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
-        
-    
-            var icon_5dcd65f8ca71a53ab7b5ea30ea9f9b55 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_ba1c7e716bfbda808a74979630ad507f = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_f348398661d8c5c658f72f72b5fa0d95 = $(`<div id="html_f348398661d8c5c658f72f72b5fa0d95" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: electric vehicle cs 2<br>Type: slow<br>Power: 3.0 kW<br>Used by: BFS</div>`)[0];
-                popup_ba1c7e716bfbda808a74979630ad507f.setContent(html_f348398661d8c5c658f72f72b5fa0d95);
-            
-        
-
-        marker_6ee898710bc9464a6512adb94e6d0c7f.bindPopup(popup_ba1c7e716bfbda808a74979630ad507f)
-        ;
-
-        
-    
-    
-            marker_6ee898710bc9464a6512adb94e6d0c7f.bindTooltip(
-                `<div>
-                     ⚡ electric vehicle cs 2 (3.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_6ee898710bc9464a6512adb94e6d0c7f.setIcon(icon_5dcd65f8ca71a53ab7b5ea30ea9f9b55);
-            
-    
-            var circle_marker_408b3a5c537b6bfa5fed5fd7abf60df7 = L.circleMarker(
-                [36.73333, 9.18333],
-                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00d4ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
-        
-    
-        var popup_c74ad25eba6b8a409b63c0c17901a871 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_e5d5f5b6270a34ad2e1efb68a3cbadc5 = $(`<div id="html_e5d5f5b6270a34ad2e1efb68a3cbadc5" style="width: 100.0%; height: 100.0%;"><b>🏙️ beja</b><br>Algorithm: BFS</div>`)[0];
-                popup_c74ad25eba6b8a409b63c0c17901a871.setContent(html_e5d5f5b6270a34ad2e1efb68a3cbadc5);
-            
-        
-
-        circle_marker_408b3a5c537b6bfa5fed5fd7abf60df7.bindPopup(popup_c74ad25eba6b8a409b63c0c17901a871)
-        ;
-
-        
-    
-    
-            circle_marker_408b3a5c537b6bfa5fed5fd7abf60df7.bindTooltip(
-                `<div>
-                     beja
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_42e6960b53150763355b310cb0b0c0aa = L.circleMarker(
-                [36.4, 10.14],
-                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00d4ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
-        
-    
-        var popup_fbafc5b7e83be63ab1dc753d9daef094 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_a73ddbbbdc00061904f0242d6b2b15da = $(`<div id="html_a73ddbbbdc00061904f0242d6b2b15da" style="width: 100.0%; height: 100.0%;"><b>🏙️ zaghouan</b><br>Algorithm: BFS</div>`)[0];
-                popup_fbafc5b7e83be63ab1dc753d9daef094.setContent(html_a73ddbbbdc00061904f0242d6b2b15da);
-            
-        
-
-        circle_marker_42e6960b53150763355b310cb0b0c0aa.bindPopup(popup_fbafc5b7e83be63ab1dc753d9daef094)
-        ;
-
-        
-    
-    
-            circle_marker_42e6960b53150763355b310cb0b0c0aa.bindTooltip(
-                `<div>
-                     zaghouan
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_3f77ef695c97105bffd4e2821c29c1d8 = L.marker(
-                [35.9032998695984, 10.544724586897246],
-                {
-}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
-        
-    
-            var icon_f841ba8af9bd812fe978836a4184244a = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_d347d64d3e3abf03bba5d3bf3df2af03 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_107e2eeca72d600efb8170567d4e98d9 = $(`<div id="html_107e2eeca72d600efb8170567d4e98d9" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: mall of sousse<br>Type: slow<br>Power: 22.0 kW<br>Used by: BFS</div>`)[0];
-                popup_d347d64d3e3abf03bba5d3bf3df2af03.setContent(html_107e2eeca72d600efb8170567d4e98d9);
-            
-        
-
-        marker_3f77ef695c97105bffd4e2821c29c1d8.bindPopup(popup_d347d64d3e3abf03bba5d3bf3df2af03)
-        ;
-
-        
-    
-    
-            marker_3f77ef695c97105bffd4e2821c29c1d8.bindTooltip(
-                `<div>
-                     ⚡ mall of sousse (22.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_3f77ef695c97105bffd4e2821c29c1d8.setIcon(icon_f841ba8af9bd812fe978836a4184244a);
-            
-    
-            var circle_marker_1f595965a9849022953dfc8daf8aa952 = L.circleMarker(
-                [34.74056, 10.76028],
-                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00d4ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
-        
-    
-        var popup_afc5429f2c69246d61581d3901421b5e = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_cc738d101d5be4b1b51485e132327c8b = $(`<div id="html_cc738d101d5be4b1b51485e132327c8b" style="width: 100.0%; height: 100.0%;"><b>🏙️ sfax</b><br>Algorithm: BFS</div>`)[0];
-                popup_afc5429f2c69246d61581d3901421b5e.setContent(html_cc738d101d5be4b1b51485e132327c8b);
-            
-        
-
-        circle_marker_1f595965a9849022953dfc8daf8aa952.bindPopup(popup_afc5429f2c69246d61581d3901421b5e)
-        ;
-
-        
-    
-    
-            circle_marker_1f595965a9849022953dfc8daf8aa952.bindTooltip(
-                `<div>
-                     sfax
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_bf828b21054c167c96cd52c2ce303c8a = L.circleMarker(
-                [33.88333, 10.11667],
-                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00d4ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
-        
-    
-        var popup_3b1db4e25027f634ccae6ef8a06d703d = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_fd620200fafd3f7b7fd8a49a39df6e94 = $(`<div id="html_fd620200fafd3f7b7fd8a49a39df6e94" style="width: 100.0%; height: 100.0%;"><b>🏙️ gabes</b><br>Algorithm: BFS</div>`)[0];
-                popup_3b1db4e25027f634ccae6ef8a06d703d.setContent(html_fd620200fafd3f7b7fd8a49a39df6e94);
-            
-        
-
-        circle_marker_bf828b21054c167c96cd52c2ce303c8a.bindPopup(popup_3b1db4e25027f634ccae6ef8a06d703d)
-        ;
-
-        
-    
-    
-            circle_marker_bf828b21054c167c96cd52c2ce303c8a.bindTooltip(
-                `<div>
-                     gabes
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_8ae2c0d9047b4f3227a58c8e724d7efb = L.marker(
-                [33.89577579000985, 10.075005711477388],
-                {
-}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
-        
-    
-            var icon_e311019acd30c26db0785e498bb9bc1b = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_f19a326ceab1a6b915be82dbe46344e5 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_ab5bd8f3712b53000ca019a850f519b0 = $(`<div id="html_ab5bd8f3712b53000ca019a850f519b0" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: route nationale 1<br>Type: slow<br>Power: 22.0 kW<br>Used by: BFS</div>`)[0];
-                popup_f19a326ceab1a6b915be82dbe46344e5.setContent(html_ab5bd8f3712b53000ca019a850f519b0);
-            
-        
-
-        marker_8ae2c0d9047b4f3227a58c8e724d7efb.bindPopup(popup_f19a326ceab1a6b915be82dbe46344e5)
-        ;
-
-        
-    
-    
-            marker_8ae2c0d9047b4f3227a58c8e724d7efb.bindTooltip(
-                `<div>
-                     ⚡ route nationale 1 (22.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_8ae2c0d9047b4f3227a58c8e724d7efb.setIcon(icon_e311019acd30c26db0785e498bb9bc1b);
-            
-    
-            var circle_marker_8e821fffb3bd1189c2cfdf37e1f0e55b = L.circleMarker(
-                [33.88333, 10.11667],
-                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00d4ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
-        
-    
-        var popup_5bf08c92e4ab54e0f3a427b9ada441d8 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_3c756576721da9b554be4d6a8575b0e6 = $(`<div id="html_3c756576721da9b554be4d6a8575b0e6" style="width: 100.0%; height: 100.0%;"><b>🏙️ gabes</b><br>Algorithm: BFS</div>`)[0];
-                popup_5bf08c92e4ab54e0f3a427b9ada441d8.setContent(html_3c756576721da9b554be4d6a8575b0e6);
-            
-        
-
-        circle_marker_8e821fffb3bd1189c2cfdf37e1f0e55b.bindPopup(popup_5bf08c92e4ab54e0f3a427b9ada441d8)
-        ;
-
-        
-    
-    
-            circle_marker_8e821fffb3bd1189c2cfdf37e1f0e55b.bindTooltip(
-                `<div>
-                     gabes
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_c9a298c06202b30a736d94f30983d401 = L.marker(
-                [33.89577579000985, 10.075005711477388],
-                {
-}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
-        
-    
-            var icon_5361cf8b0cd03cbf2520ce1383bcea08 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_11f38a23fef949a24833136fae5a654d = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_2af2f02a59cb2ba20534a4cf0db4ab14 = $(`<div id="html_2af2f02a59cb2ba20534a4cf0db4ab14" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: route nationale 1<br>Type: slow<br>Power: 22.0 kW<br>Used by: BFS</div>`)[0];
-                popup_11f38a23fef949a24833136fae5a654d.setContent(html_2af2f02a59cb2ba20534a4cf0db4ab14);
-            
-        
-
-        marker_c9a298c06202b30a736d94f30983d401.bindPopup(popup_11f38a23fef949a24833136fae5a654d)
-        ;
-
-        
-    
-    
-            marker_c9a298c06202b30a736d94f30983d401.bindTooltip(
-                `<div>
-                     ⚡ route nationale 1 (22.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_c9a298c06202b30a736d94f30983d401.setIcon(icon_5361cf8b0cd03cbf2520ce1383bcea08);
-            
-    
-            var circle_marker_a827d5a60f7b259e6048645499c82b4b = L.circleMarker(
-                [33.88333, 10.11667],
-                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00d4ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
-        
-    
-        var popup_ab592c182def1253a8df1d1c7e571d39 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_02966f536a7ea492ca4a4efd026b08f1 = $(`<div id="html_02966f536a7ea492ca4a4efd026b08f1" style="width: 100.0%; height: 100.0%;"><b>🏙️ gabes</b><br>Algorithm: BFS</div>`)[0];
-                popup_ab592c182def1253a8df1d1c7e571d39.setContent(html_02966f536a7ea492ca4a4efd026b08f1);
-            
-        
-
-        circle_marker_a827d5a60f7b259e6048645499c82b4b.bindPopup(popup_ab592c182def1253a8df1d1c7e571d39)
-        ;
-
-        
-    
-    
-            circle_marker_a827d5a60f7b259e6048645499c82b4b.bindTooltip(
-                `<div>
-                     gabes
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_12d66cd765ee8fba3f0701317b8f3364 = L.circleMarker(
-                [33.35, 10.49],
-                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00d4ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
-        
-    
-        var popup_fafd1838e2188356dea7d79d0599e6c7 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_e0892c2a4fa326c472c7ea1397f5eacd = $(`<div id="html_e0892c2a4fa326c472c7ea1397f5eacd" style="width: 100.0%; height: 100.0%;"><b>🏙️ medenine</b><br>Algorithm: BFS</div>`)[0];
-                popup_fafd1838e2188356dea7d79d0599e6c7.setContent(html_e0892c2a4fa326c472c7ea1397f5eacd);
-            
-        
-
-        circle_marker_12d66cd765ee8fba3f0701317b8f3364.bindPopup(popup_fafd1838e2188356dea7d79d0599e6c7)
-        ;
-
-        
-    
-    
-            circle_marker_12d66cd765ee8fba3f0701317b8f3364.bindTooltip(
-                `<div>
-                     medenine
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_5c7156b10672ae8234ed336fc4455914 = L.marker(
-                [32.93333, 10.45],
-                {
-}
-            ).addTo(feature_group_ca8101ca899e56eb408243d3c0188874);
-        
-    
-            var icon_79b210615d20eeb7bbc0e3596763b18f = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flag",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_4c0b7e6faa69a567eb7b7b3cb7610391 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_d17ac4ba77623b34c6e1dbed20fc958a = $(`<div id="html_d17ac4ba77623b34c6e1dbed20fc958a" style="width: 100.0%; height: 100.0%;"><b>🔴 GOAL</b><br>tataouine</div>`)[0];
-                popup_4c0b7e6faa69a567eb7b7b3cb7610391.setContent(html_d17ac4ba77623b34c6e1dbed20fc958a);
-            
-        
-
-        marker_5c7156b10672ae8234ed336fc4455914.bindPopup(popup_4c0b7e6faa69a567eb7b7b3cb7610391)
-        ;
-
-        
-    
-    
-            marker_5c7156b10672ae8234ed336fc4455914.bindTooltip(
-                `<div>
-                     GOAL: tataouine
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_5c7156b10672ae8234ed336fc4455914.setIcon(icon_79b210615d20eeb7bbc0e3596763b18f);
-            
-    
-            feature_group_ca8101ca899e56eb408243d3c0188874.addTo(map_fe636c9ef40ee173111011cb854c513e);
-        
-    
-            var feature_group_801d41bf19b327fdc9b31dc15ae82f76 = L.featureGroup(
-                {
-}
-            );
-        
-    
-            var poly_line_01d3e73c5288545e92de217fa787eb3e = L.polyline(
-                [[37.29, 9.87], [36.942323278160565, 10.252401472674228], [36.9279322128355, 10.27388277712303], [36.84953885029565, 10.266033038883537], [36.83541510036865, 10.20970119476526], [36.80278, 10.17972], [36.80188846327424, 10.189722229672237], [36.733429029597865, 10.224840313655134], [36.80778, 10.10111], [36.247161607668616, 10.425836973245396], [35.82556, 10.64111], [35.568043061409355, 10.612785025111124], [35.25743210043021, 10.652192124270757], [34.74056, 10.76028], [33.88333, 10.11667], [33.89577579000985, 10.075005711477388], [33.35, 10.49], [32.93333, 10.45]],
-                {"bubblingMouseEvents": true, "color": "#00ff88", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#00ff88", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 6}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-            poly_line_01d3e73c5288545e92de217fa787eb3e.bindTooltip(
-                `<div>
-                     A* route
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_3944e190292c585865c852159ed7e6e8 = L.marker(
-                [37.29, 9.87],
-                {
-}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-            var icon_9fa78b1adf3780ecf651f79a87ed2913 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "green",
-  "iconColor": "white",
-  "icon": "play",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_490c482547f548d37d80ca7e7cefd3d0 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_48f8ef6f13ea97e556a388d1eba30eb5 = $(`<div id="html_48f8ef6f13ea97e556a388d1eba30eb5" style="width: 100.0%; height: 100.0%;"><b>🟢 START</b><br>bizerte</div>`)[0];
-                popup_490c482547f548d37d80ca7e7cefd3d0.setContent(html_48f8ef6f13ea97e556a388d1eba30eb5);
-            
-        
-
-        marker_3944e190292c585865c852159ed7e6e8.bindPopup(popup_490c482547f548d37d80ca7e7cefd3d0)
-        ;
-
-        
-    
-    
-            marker_3944e190292c585865c852159ed7e6e8.bindTooltip(
-                `<div>
-                     START: bizerte
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_3944e190292c585865c852159ed7e6e8.setIcon(icon_9fa78b1adf3780ecf651f79a87ed2913);
-            
-    
-            var marker_65acab3e9e1ae770c453f3aff17b1267 = L.marker(
-                [36.942323278160565, 10.252401472674228],
-                {
-}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-            var icon_fa478abeb5b9b9d8336dd15a01035c03 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_67fcaa29d2f26cdc6e794f7c8fb87aa7 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_1cf1379f83dc3fa637adb2de3a321e27 = $(`<div id="html_1cf1379f83dc3fa637adb2de3a321e27" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: porsche destination cs 1<br>Type: slow<br>Power: 11.0 kW<br>Used by: A*</div>`)[0];
-                popup_67fcaa29d2f26cdc6e794f7c8fb87aa7.setContent(html_1cf1379f83dc3fa637adb2de3a321e27);
-            
-        
-
-        marker_65acab3e9e1ae770c453f3aff17b1267.bindPopup(popup_67fcaa29d2f26cdc6e794f7c8fb87aa7)
-        ;
-
-        
-    
-    
-            marker_65acab3e9e1ae770c453f3aff17b1267.bindTooltip(
-                `<div>
-                     ⚡ porsche destination cs 1 (11.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_65acab3e9e1ae770c453f3aff17b1267.setIcon(icon_fa478abeb5b9b9d8336dd15a01035c03);
-            
-    
-            var marker_0cbd5228530c02a034f5feb8e35c4366 = L.marker(
-                [36.9279322128355, 10.27388277712303],
-                {
-}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-            var icon_cff013922189eaac62d270781f1609b8 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_fe12c776a1900ff377ecc452dcea99ae = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_bb796fcd74b53971283c08769dbe515d = $(`<div id="html_bb796fcd74b53971283c08769dbe515d" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: porsche destination cs 2<br>Type: slow<br>Power: 11.0 kW<br>Used by: A*</div>`)[0];
-                popup_fe12c776a1900ff377ecc452dcea99ae.setContent(html_bb796fcd74b53971283c08769dbe515d);
-            
-        
-
-        marker_0cbd5228530c02a034f5feb8e35c4366.bindPopup(popup_fe12c776a1900ff377ecc452dcea99ae)
-        ;
-
-        
-    
-    
-            marker_0cbd5228530c02a034f5feb8e35c4366.bindTooltip(
-                `<div>
-                     ⚡ porsche destination cs 2 (11.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_0cbd5228530c02a034f5feb8e35c4366.setIcon(icon_cff013922189eaac62d270781f1609b8);
-            
-    
-            var marker_9a58f2b614680771d51d24b7457d423c = L.marker(
-                [36.84953885029565, 10.266033038883537],
-                {
-}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-            var icon_f471cba4fb0c6f6d8c1cbfc8358d1cd7 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "orange",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_8c42f625bf1ad438dac2c758d963220a = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_9ec6688520ff81f3b7bdee10b133a691 = $(`<div id="html_9ec6688520ff81f3b7bdee10b133a691" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: totalenergies cs<br>Type: medium<br>Power: 40.0 kW<br>Used by: A*</div>`)[0];
-                popup_8c42f625bf1ad438dac2c758d963220a.setContent(html_9ec6688520ff81f3b7bdee10b133a691);
-            
-        
-
-        marker_9a58f2b614680771d51d24b7457d423c.bindPopup(popup_8c42f625bf1ad438dac2c758d963220a)
-        ;
-
-        
-    
-    
-            marker_9a58f2b614680771d51d24b7457d423c.bindTooltip(
-                `<div>
-                     ⚡ totalenergies cs (40.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_9a58f2b614680771d51d24b7457d423c.setIcon(icon_f471cba4fb0c6f6d8c1cbfc8358d1cd7);
-            
-    
-            var marker_7ced4e7f32e5b42c5b4c3e028fb30e34 = L.marker(
-                [36.83541510036865, 10.20970119476526],
-                {
-}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-            var icon_14f2c5cc8735ec87c424f585a62e4b32 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_2504af9eb1aba66a0ce03febf819e6d8 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_658b0a01e471e5383857ace280b574cb = $(`<div id="html_658b0a01e471e5383857ace280b574cb" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: porsche destination cs 3<br>Type: slow<br>Power: 11.0 kW<br>Used by: A*</div>`)[0];
-                popup_2504af9eb1aba66a0ce03febf819e6d8.setContent(html_658b0a01e471e5383857ace280b574cb);
-            
-        
-
-        marker_7ced4e7f32e5b42c5b4c3e028fb30e34.bindPopup(popup_2504af9eb1aba66a0ce03febf819e6d8)
-        ;
-
-        
-    
-    
-            marker_7ced4e7f32e5b42c5b4c3e028fb30e34.bindTooltip(
-                `<div>
-                     ⚡ porsche destination cs 3 (11.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_7ced4e7f32e5b42c5b4c3e028fb30e34.setIcon(icon_14f2c5cc8735ec87c424f585a62e4b32);
-            
-    
-            var circle_marker_82764c4251632cfb2022d6474639d294 = L.circleMarker(
-                [36.80278, 10.17972],
-                {"bubblingMouseEvents": true, "color": "#00ff88", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff88", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-        var popup_06a92ed5e9c0409271004524cc620f6a = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_52261750261287153df44baf7b4a2f30 = $(`<div id="html_52261750261287153df44baf7b4a2f30" style="width: 100.0%; height: 100.0%;"><b>🏙️ tunis</b><br>Algorithm: A*</div>`)[0];
-                popup_06a92ed5e9c0409271004524cc620f6a.setContent(html_52261750261287153df44baf7b4a2f30);
-            
-        
-
-        circle_marker_82764c4251632cfb2022d6474639d294.bindPopup(popup_06a92ed5e9c0409271004524cc620f6a)
-        ;
-
-        
-    
-    
-            circle_marker_82764c4251632cfb2022d6474639d294.bindTooltip(
-                `<div>
-                     tunis
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_378b675dae863b23208f119d82dbab56 = L.marker(
-                [36.80188846327424, 10.189722229672237],
-                {
-}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-            var icon_06c73611e89489df8e5a073d838b6463 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_628c7f8f5fb4153bbde4e410902cd0a1 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_ee762ef61001d9baedc60473c8b5065a = $(`<div id="html_ee762ef61001d9baedc60473c8b5065a" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: porsche destination cs 5<br>Type: slow<br>Power: 11.0 kW<br>Used by: A*</div>`)[0];
-                popup_628c7f8f5fb4153bbde4e410902cd0a1.setContent(html_ee762ef61001d9baedc60473c8b5065a);
-            
-        
-
-        marker_378b675dae863b23208f119d82dbab56.bindPopup(popup_628c7f8f5fb4153bbde4e410902cd0a1)
-        ;
-
-        
-    
-    
-            marker_378b675dae863b23208f119d82dbab56.bindTooltip(
-                `<div>
-                     ⚡ porsche destination cs 5 (11.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_378b675dae863b23208f119d82dbab56.setIcon(icon_06c73611e89489df8e5a073d838b6463);
-            
-    
-            var marker_8d6ef58cbae202c0d758ea1f07a201d0 = L.marker(
-                [36.733429029597865, 10.224840313655134],
-                {
-}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-            var icon_7fed92392bd5cbee61f8d3acbeb8b711 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_78229b1237931d3b0a448492640e9393 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_0995650ddae635e6e5949232f9127b3e = $(`<div id="html_0995650ddae635e6e5949232f9127b3e" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: electric vehicle cs 2<br>Type: slow<br>Power: 3.0 kW<br>Used by: A*</div>`)[0];
-                popup_78229b1237931d3b0a448492640e9393.setContent(html_0995650ddae635e6e5949232f9127b3e);
-            
-        
-
-        marker_8d6ef58cbae202c0d758ea1f07a201d0.bindPopup(popup_78229b1237931d3b0a448492640e9393)
-        ;
-
-        
-    
-    
-            marker_8d6ef58cbae202c0d758ea1f07a201d0.bindTooltip(
-                `<div>
-                     ⚡ electric vehicle cs 2 (3.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_8d6ef58cbae202c0d758ea1f07a201d0.setIcon(icon_7fed92392bd5cbee61f8d3acbeb8b711);
-            
-    
-            var circle_marker_9d89cbc89a9dfad53078b70767590ae9 = L.circleMarker(
-                [36.80778, 10.10111],
-                {"bubblingMouseEvents": true, "color": "#00ff88", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff88", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-        var popup_2a8671e7bcf2529a4a3058d901692561 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_47c4d48bdd28ca52f1dcca8eb7de1623 = $(`<div id="html_47c4d48bdd28ca52f1dcca8eb7de1623" style="width: 100.0%; height: 100.0%;"><b>🏙️ manouba</b><br>Algorithm: A*</div>`)[0];
-                popup_2a8671e7bcf2529a4a3058d901692561.setContent(html_47c4d48bdd28ca52f1dcca8eb7de1623);
-            
-        
-
-        circle_marker_9d89cbc89a9dfad53078b70767590ae9.bindPopup(popup_2a8671e7bcf2529a4a3058d901692561)
-        ;
-
-        
-    
-    
-            circle_marker_9d89cbc89a9dfad53078b70767590ae9.bindTooltip(
-                `<div>
-                     manouba
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_f40c9b819158ac1bf7efad56203ee28c = L.marker(
+            var marker_ca494d6e296b390539dd4d1a65040ef5 = L.marker(
                 [36.247161607668616, 10.425836973245396],
                 {
 }
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
+            ).addTo(feature_group_c96f6b6f5f092c415dcc982181dfc282);
         
     
-            var icon_dc31f3ff8c9d472f034b6e72c84dd6b8 = L.AwesomeMarkers.icon(
+            var icon_267d793e046b0756e43cbfc030b0e37b = L.AwesomeMarkers.icon(
                 {
   "markerColor": "orange",
   "iconColor": "white",
@@ -1226,24 +214,24 @@
             );
         
     
-        var popup_b0bb2a885125eeff64f61ac439f33b11 = L.popup({
+        var popup_e98bbeef6a21fe14360da80f94f90a03 = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_64ec9b6fe75d9a858e73123a72062340 = $(`<div id="html_64ec9b6fe75d9a858e73123a72062340" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: shell sidi khelifa - direction tunis<br>Type: medium<br>Power: 50.0 kW<br>Used by: A*</div>`)[0];
-                popup_b0bb2a885125eeff64f61ac439f33b11.setContent(html_64ec9b6fe75d9a858e73123a72062340);
+                var html_ae0fd03693e3476f0d471b667ab5ec9a = $(`<div id="html_ae0fd03693e3476f0d471b667ab5ec9a" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: shell sidi khelifa - direction tunis<br>Type: medium<br>Power: 50.0 kW<br>Used by: BFS</div>`)[0];
+                popup_e98bbeef6a21fe14360da80f94f90a03.setContent(html_ae0fd03693e3476f0d471b667ab5ec9a);
             
         
 
-        marker_f40c9b819158ac1bf7efad56203ee28c.bindPopup(popup_b0bb2a885125eeff64f61ac439f33b11)
+        marker_ca494d6e296b390539dd4d1a65040ef5.bindPopup(popup_e98bbeef6a21fe14360da80f94f90a03)
         ;
 
         
     
     
-            marker_f40c9b819158ac1bf7efad56203ee28c.bindTooltip(
+            marker_ca494d6e296b390539dd4d1a65040ef5.bindTooltip(
                 `<div>
                      ⚡ shell sidi khelifa - direction tunis (50.0kW)
                  </div>`,
@@ -1253,293 +241,17 @@
             );
         
     
-                marker_f40c9b819158ac1bf7efad56203ee28c.setIcon(icon_dc31f3ff8c9d472f034b6e72c84dd6b8);
+                marker_ca494d6e296b390539dd4d1a65040ef5.setIcon(icon_267d793e046b0756e43cbfc030b0e37b);
             
     
-            var circle_marker_faa38e9c61afe3bbf0f1da241af41cd6 = L.circleMarker(
-                [35.82556, 10.64111],
-                {"bubblingMouseEvents": true, "color": "#00ff88", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff88", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-        var popup_422f7bbb79d4498332157b87bf987654 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_47e8ae84970db48322e98b4a43599099 = $(`<div id="html_47e8ae84970db48322e98b4a43599099" style="width: 100.0%; height: 100.0%;"><b>🏙️ sousse</b><br>Algorithm: A*</div>`)[0];
-                popup_422f7bbb79d4498332157b87bf987654.setContent(html_47e8ae84970db48322e98b4a43599099);
-            
-        
-
-        circle_marker_faa38e9c61afe3bbf0f1da241af41cd6.bindPopup(popup_422f7bbb79d4498332157b87bf987654)
-        ;
-
-        
-    
-    
-            circle_marker_faa38e9c61afe3bbf0f1da241af41cd6.bindTooltip(
-                `<div>
-                     sousse
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_39f7e6c4f79e713814ec9e305bf78a77 = L.marker(
-                [35.568043061409355, 10.612785025111124],
-                {
-}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-            var icon_88f23bcd67e3dab32f410a25671b0999 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_3547f9a3f0890d2945945fd3a8babc9c = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_ae113707f15d3baa505c29aff0287b70 = $(`<div id="html_ae113707f15d3baa505c29aff0287b70" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: aire de service borjine<br>Type: slow<br>Power: 22.0 kW<br>Used by: A*</div>`)[0];
-                popup_3547f9a3f0890d2945945fd3a8babc9c.setContent(html_ae113707f15d3baa505c29aff0287b70);
-            
-        
-
-        marker_39f7e6c4f79e713814ec9e305bf78a77.bindPopup(popup_3547f9a3f0890d2945945fd3a8babc9c)
-        ;
-
-        
-    
-    
-            marker_39f7e6c4f79e713814ec9e305bf78a77.bindTooltip(
-                `<div>
-                     ⚡ aire de service borjine (22.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_39f7e6c4f79e713814ec9e305bf78a77.setIcon(icon_88f23bcd67e3dab32f410a25671b0999);
-            
-    
-            var marker_ebb530c289ecd4439cec884a7b759ce4 = L.marker(
-                [35.25743210043021, 10.652192124270757],
-                {
-}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-            var icon_6839fa624c2576a6cecaf654f72f7000 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_72c4090f778c7ba6e5fc31fb16b6e870 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_e02f6f69edf53758401ecd7dbbe69abc = $(`<div id="html_e02f6f69edf53758401ecd7dbbe69abc" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: aire de service el jem<br>Type: slow<br>Power: 22.0 kW<br>Used by: A*</div>`)[0];
-                popup_72c4090f778c7ba6e5fc31fb16b6e870.setContent(html_e02f6f69edf53758401ecd7dbbe69abc);
-            
-        
-
-        marker_ebb530c289ecd4439cec884a7b759ce4.bindPopup(popup_72c4090f778c7ba6e5fc31fb16b6e870)
-        ;
-
-        
-    
-    
-            marker_ebb530c289ecd4439cec884a7b759ce4.bindTooltip(
-                `<div>
-                     ⚡ aire de service el jem (22.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_ebb530c289ecd4439cec884a7b759ce4.setIcon(icon_6839fa624c2576a6cecaf654f72f7000);
-            
-    
-            var circle_marker_c5a66513eb3526b2b1dc35e0717dc3ad = L.circleMarker(
+            var marker_11134379c40fa45bd0ba0918c1847038 = L.marker(
                 [34.74056, 10.76028],
-                {"bubblingMouseEvents": true, "color": "#00ff88", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff88", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-        var popup_8433e76864ea2bf114f089c21f04fd57 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_5c55b24a8bdde94da8fc759763b9349e = $(`<div id="html_5c55b24a8bdde94da8fc759763b9349e" style="width: 100.0%; height: 100.0%;"><b>🏙️ sfax</b><br>Algorithm: A*</div>`)[0];
-                popup_8433e76864ea2bf114f089c21f04fd57.setContent(html_5c55b24a8bdde94da8fc759763b9349e);
-            
-        
-
-        circle_marker_c5a66513eb3526b2b1dc35e0717dc3ad.bindPopup(popup_8433e76864ea2bf114f089c21f04fd57)
-        ;
-
-        
-    
-    
-            circle_marker_c5a66513eb3526b2b1dc35e0717dc3ad.bindTooltip(
-                `<div>
-                     sfax
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_96fa0f366765961dea24d4baf8c94b5f = L.circleMarker(
-                [33.88333, 10.11667],
-                {"bubblingMouseEvents": true, "color": "#00ff88", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff88", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-        var popup_b78b081682312e41b8df2727904cef7c = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_b5d1b08a4c5366fe2fe1ffb94f23cd84 = $(`<div id="html_b5d1b08a4c5366fe2fe1ffb94f23cd84" style="width: 100.0%; height: 100.0%;"><b>🏙️ gabes</b><br>Algorithm: A*</div>`)[0];
-                popup_b78b081682312e41b8df2727904cef7c.setContent(html_b5d1b08a4c5366fe2fe1ffb94f23cd84);
-            
-        
-
-        circle_marker_96fa0f366765961dea24d4baf8c94b5f.bindPopup(popup_b78b081682312e41b8df2727904cef7c)
-        ;
-
-        
-    
-    
-            circle_marker_96fa0f366765961dea24d4baf8c94b5f.bindTooltip(
-                `<div>
-                     gabes
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_047cafd094692e2edd6d881f8deb7146 = L.marker(
-                [33.89577579000985, 10.075005711477388],
                 {
 }
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
+            ).addTo(feature_group_c96f6b6f5f092c415dcc982181dfc282);
         
     
-            var icon_640291bf3e8f112ef7d92b11e0ef9618 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_94b7ea6f22f73f26ae0d9332c8e29310 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_cc93a482c91e5a75ca0a8e1c23d9984e = $(`<div id="html_cc93a482c91e5a75ca0a8e1c23d9984e" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: route nationale 1<br>Type: slow<br>Power: 22.0 kW<br>Used by: A*</div>`)[0];
-                popup_94b7ea6f22f73f26ae0d9332c8e29310.setContent(html_cc93a482c91e5a75ca0a8e1c23d9984e);
-            
-        
-
-        marker_047cafd094692e2edd6d881f8deb7146.bindPopup(popup_94b7ea6f22f73f26ae0d9332c8e29310)
-        ;
-
-        
-    
-    
-            marker_047cafd094692e2edd6d881f8deb7146.bindTooltip(
-                `<div>
-                     ⚡ route nationale 1 (22.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_047cafd094692e2edd6d881f8deb7146.setIcon(icon_640291bf3e8f112ef7d92b11e0ef9618);
-            
-    
-            var circle_marker_50ec3b4344d9668e59333fb7981fbd8a = L.circleMarker(
-                [33.35, 10.49],
-                {"bubblingMouseEvents": true, "color": "#00ff88", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff88", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-        var popup_0fa9ff101707468a9885c548784fd456 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_cc475e7e36a80d75941c78de99596946 = $(`<div id="html_cc475e7e36a80d75941c78de99596946" style="width: 100.0%; height: 100.0%;"><b>🏙️ medenine</b><br>Algorithm: A*</div>`)[0];
-                popup_0fa9ff101707468a9885c548784fd456.setContent(html_cc475e7e36a80d75941c78de99596946);
-            
-        
-
-        circle_marker_50ec3b4344d9668e59333fb7981fbd8a.bindPopup(popup_0fa9ff101707468a9885c548784fd456)
-        ;
-
-        
-    
-    
-            circle_marker_50ec3b4344d9668e59333fb7981fbd8a.bindTooltip(
-                `<div>
-                     medenine
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_ba3f88a3f9e4c3f711855553b2d03410 = L.marker(
-                [32.93333, 10.45],
-                {
-}
-            ).addTo(feature_group_801d41bf19b327fdc9b31dc15ae82f76);
-        
-    
-            var icon_cbc276079bb0e9fdfe9d12100e221441 = L.AwesomeMarkers.icon(
+            var icon_5bca343be452d824f4d1afb3b676beef = L.AwesomeMarkers.icon(
                 {
   "markerColor": "red",
   "iconColor": "white",
@@ -1550,26 +262,26 @@
             );
         
     
-        var popup_4e817a7f7245983e9f95c2646bc4a87f = L.popup({
+        var popup_740b845a9524f99f6cf3166e58bfbe01 = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_14834063ed06022a596aa05445b0e26e = $(`<div id="html_14834063ed06022a596aa05445b0e26e" style="width: 100.0%; height: 100.0%;"><b>🔴 GOAL</b><br>tataouine</div>`)[0];
-                popup_4e817a7f7245983e9f95c2646bc4a87f.setContent(html_14834063ed06022a596aa05445b0e26e);
+                var html_bab1793cfa16a04f64b75b48714698b2 = $(`<div id="html_bab1793cfa16a04f64b75b48714698b2" style="width: 100.0%; height: 100.0%;"><b>🔴 GOAL</b><br>sfax</div>`)[0];
+                popup_740b845a9524f99f6cf3166e58bfbe01.setContent(html_bab1793cfa16a04f64b75b48714698b2);
             
         
 
-        marker_ba3f88a3f9e4c3f711855553b2d03410.bindPopup(popup_4e817a7f7245983e9f95c2646bc4a87f)
+        marker_11134379c40fa45bd0ba0918c1847038.bindPopup(popup_740b845a9524f99f6cf3166e58bfbe01)
         ;
 
         
     
     
-            marker_ba3f88a3f9e4c3f711855553b2d03410.bindTooltip(
+            marker_11134379c40fa45bd0ba0918c1847038.bindTooltip(
                 `<div>
-                     GOAL: tataouine
+                     GOAL: sfax
                  </div>`,
                 {
   "sticky": true,
@@ -1577,27 +289,27 @@
             );
         
     
-                marker_ba3f88a3f9e4c3f711855553b2d03410.setIcon(icon_cbc276079bb0e9fdfe9d12100e221441);
+                marker_11134379c40fa45bd0ba0918c1847038.setIcon(icon_5bca343be452d824f4d1afb3b676beef);
             
     
-            feature_group_801d41bf19b327fdc9b31dc15ae82f76.addTo(map_fe636c9ef40ee173111011cb854c513e);
+            feature_group_c96f6b6f5f092c415dcc982181dfc282.addTo(map_34e1da9353718bf7d65c088487396962);
         
     
-            var feature_group_bb40586003a36b4ebc7e8901594931cb = L.featureGroup(
+            var feature_group_33e49f386344d2a9c01a671a1411437e = L.featureGroup(
                 {
 }
             );
         
     
-            var poly_line_cd4b79ec5009f96e8c5f8eeded567ed9 = L.polyline(
-                [[37.29, 9.87], [36.80778, 10.10111], [36.80278, 10.17972], [36.80188846327424, 10.189722229672237], [36.733429029597865, 10.224840313655134], [36.08333, 9.36667], [35.68, 10.1], [35.82556, 10.64111], [35.568043061409355, 10.612785025111124], [35.84049320890155, 10.622152316586837], [34.74056, 10.76028], [33.88333, 10.11667], [33.89577579000985, 10.075005711477388], [33.35, 10.49], [32.93333, 10.45]],
-                {"bubblingMouseEvents": true, "color": "#ff6600", "dashArray": "8 4", "dashOffset": null, "fill": false, "fillColor": "#ff6600", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 6}
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
+            var poly_line_ed4a6d71d63ad08319f5d2a9272f36bf = L.polyline(
+                [[36.80278, 10.17972], [35.9032998695984, 10.544724586897246], [34.74056, 10.76028]],
+                {"bubblingMouseEvents": true, "color": "#00ff88", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#00ff88", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(feature_group_33e49f386344d2a9c01a671a1411437e);
         
     
-            poly_line_cd4b79ec5009f96e8c5f8eeded567ed9.bindTooltip(
+            poly_line_ed4a6d71d63ad08319f5d2a9272f36bf.bindTooltip(
                 `<div>
-                     GBFS route
+                     A* route
                  </div>`,
                 {
   "sticky": true,
@@ -1605,14 +317,14 @@
             );
         
     
-            var marker_65dd74264554f3381e7cbc81ec97711e = L.marker(
-                [37.29, 9.87],
+            var marker_29bb6fb05f068a0f9578098551a4fc58 = L.marker(
+                [36.80278, 10.17972],
                 {
 }
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
+            ).addTo(feature_group_33e49f386344d2a9c01a671a1411437e);
         
     
-            var icon_574d614078968f61f0c45fb8c782f1fa = L.AwesomeMarkers.icon(
+            var icon_2820bb706f449dc1e2196d98927ab533 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -1623,26 +335,26 @@
             );
         
     
-        var popup_d0238e259dc071d8c53e367e87dc5c52 = L.popup({
+        var popup_00ef213c6196e3cb938835e62732e18b = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_90e8aa99eb1d9249ff73cc00567b6ca1 = $(`<div id="html_90e8aa99eb1d9249ff73cc00567b6ca1" style="width: 100.0%; height: 100.0%;"><b>🟢 START</b><br>bizerte</div>`)[0];
-                popup_d0238e259dc071d8c53e367e87dc5c52.setContent(html_90e8aa99eb1d9249ff73cc00567b6ca1);
+                var html_0b2ab90d251169ec4f80895ad7c8823c = $(`<div id="html_0b2ab90d251169ec4f80895ad7c8823c" style="width: 100.0%; height: 100.0%;"><b>🟢 START</b><br>tunis</div>`)[0];
+                popup_00ef213c6196e3cb938835e62732e18b.setContent(html_0b2ab90d251169ec4f80895ad7c8823c);
             
         
 
-        marker_65dd74264554f3381e7cbc81ec97711e.bindPopup(popup_d0238e259dc071d8c53e367e87dc5c52)
+        marker_29bb6fb05f068a0f9578098551a4fc58.bindPopup(popup_00ef213c6196e3cb938835e62732e18b)
         ;
 
         
     
     
-            marker_65dd74264554f3381e7cbc81ec97711e.bindTooltip(
+            marker_29bb6fb05f068a0f9578098551a4fc58.bindTooltip(
                 `<div>
-                     START: bizerte
+                     START: tunis
                  </div>`,
                 {
   "sticky": true,
@@ -1650,83 +362,17 @@
             );
         
     
-                marker_65dd74264554f3381e7cbc81ec97711e.setIcon(icon_574d614078968f61f0c45fb8c782f1fa);
+                marker_29bb6fb05f068a0f9578098551a4fc58.setIcon(icon_2820bb706f449dc1e2196d98927ab533);
             
     
-            var circle_marker_e18aaae3db8537fb4066f5ca64d43b82 = L.circleMarker(
-                [36.80778, 10.10111],
-                {"bubblingMouseEvents": true, "color": "#ff6600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
-        
-    
-        var popup_9ef9f18e68d4f526f46b8f85bce4386a = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_110085a7fd25c7636f73fa4de6cdffa3 = $(`<div id="html_110085a7fd25c7636f73fa4de6cdffa3" style="width: 100.0%; height: 100.0%;"><b>🏙️ manouba</b><br>Algorithm: GBFS</div>`)[0];
-                popup_9ef9f18e68d4f526f46b8f85bce4386a.setContent(html_110085a7fd25c7636f73fa4de6cdffa3);
-            
-        
-
-        circle_marker_e18aaae3db8537fb4066f5ca64d43b82.bindPopup(popup_9ef9f18e68d4f526f46b8f85bce4386a)
-        ;
-
-        
-    
-    
-            circle_marker_e18aaae3db8537fb4066f5ca64d43b82.bindTooltip(
-                `<div>
-                     manouba
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_552d1fbe97e12d82e88b570985d56827 = L.circleMarker(
-                [36.80278, 10.17972],
-                {"bubblingMouseEvents": true, "color": "#ff6600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
-        
-    
-        var popup_40e5d3e9e5fbfe81bca8157f4d2c9ad4 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_1a8b8973f7b26f0f783c3e2406f9d351 = $(`<div id="html_1a8b8973f7b26f0f783c3e2406f9d351" style="width: 100.0%; height: 100.0%;"><b>🏙️ tunis</b><br>Algorithm: GBFS</div>`)[0];
-                popup_40e5d3e9e5fbfe81bca8157f4d2c9ad4.setContent(html_1a8b8973f7b26f0f783c3e2406f9d351);
-            
-        
-
-        circle_marker_552d1fbe97e12d82e88b570985d56827.bindPopup(popup_40e5d3e9e5fbfe81bca8157f4d2c9ad4)
-        ;
-
-        
-    
-    
-            circle_marker_552d1fbe97e12d82e88b570985d56827.bindTooltip(
-                `<div>
-                     tunis
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_251e5ef947e7be67254d108d37d9ad89 = L.marker(
-                [36.80188846327424, 10.189722229672237],
+            var marker_23be20573597912c735e28bb07648eb8 = L.marker(
+                [35.9032998695984, 10.544724586897246],
                 {
 }
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
+            ).addTo(feature_group_33e49f386344d2a9c01a671a1411437e);
         
     
-            var icon_46ce8642631b3d8b23b3ab59426f2d6c = L.AwesomeMarkers.icon(
+            var icon_91f5892e3b8f98da77be2d5fba445e70 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "red",
   "iconColor": "white",
@@ -1737,26 +383,26 @@
             );
         
     
-        var popup_b1cec691e0653dfd78bea6642b543db9 = L.popup({
+        var popup_ba8a3ac82afe807ca9b69b8e394a778b = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_26e3d7b563c98bacce3ff533724403bd = $(`<div id="html_26e3d7b563c98bacce3ff533724403bd" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: porsche destination cs 5<br>Type: slow<br>Power: 11.0 kW<br>Used by: GBFS</div>`)[0];
-                popup_b1cec691e0653dfd78bea6642b543db9.setContent(html_26e3d7b563c98bacce3ff533724403bd);
+                var html_bf79c4ef674798c51136855505786393 = $(`<div id="html_bf79c4ef674798c51136855505786393" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: mall of sousse<br>Type: slow<br>Power: 22.0 kW<br>Used by: A*</div>`)[0];
+                popup_ba8a3ac82afe807ca9b69b8e394a778b.setContent(html_bf79c4ef674798c51136855505786393);
             
         
 
-        marker_251e5ef947e7be67254d108d37d9ad89.bindPopup(popup_b1cec691e0653dfd78bea6642b543db9)
+        marker_23be20573597912c735e28bb07648eb8.bindPopup(popup_ba8a3ac82afe807ca9b69b8e394a778b)
         ;
 
         
     
     
-            marker_251e5ef947e7be67254d108d37d9ad89.bindTooltip(
+            marker_23be20573597912c735e28bb07648eb8.bindTooltip(
                 `<div>
-                     ⚡ porsche destination cs 5 (11.0kW)
+                     ⚡ mall of sousse (22.0kW)
                  </div>`,
                 {
   "sticky": true,
@@ -1764,407 +410,17 @@
             );
         
     
-                marker_251e5ef947e7be67254d108d37d9ad89.setIcon(icon_46ce8642631b3d8b23b3ab59426f2d6c);
+                marker_23be20573597912c735e28bb07648eb8.setIcon(icon_91f5892e3b8f98da77be2d5fba445e70);
             
     
-            var marker_74910ae36c8d37faaba0f0ddb9bea4f8 = L.marker(
-                [36.733429029597865, 10.224840313655134],
-                {
-}
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
-        
-    
-            var icon_0a7fadaf3e947a96a1e938643e313084 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_0450891875ac7016a3aecf30a2daf0bf = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_4c598cffd33b069127f941da8ad84953 = $(`<div id="html_4c598cffd33b069127f941da8ad84953" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: electric vehicle cs 2<br>Type: slow<br>Power: 3.0 kW<br>Used by: GBFS</div>`)[0];
-                popup_0450891875ac7016a3aecf30a2daf0bf.setContent(html_4c598cffd33b069127f941da8ad84953);
-            
-        
-
-        marker_74910ae36c8d37faaba0f0ddb9bea4f8.bindPopup(popup_0450891875ac7016a3aecf30a2daf0bf)
-        ;
-
-        
-    
-    
-            marker_74910ae36c8d37faaba0f0ddb9bea4f8.bindTooltip(
-                `<div>
-                     ⚡ electric vehicle cs 2 (3.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_74910ae36c8d37faaba0f0ddb9bea4f8.setIcon(icon_0a7fadaf3e947a96a1e938643e313084);
-            
-    
-            var circle_marker_5c454b6d25e14c0dcbf4b17c2e10ff8b = L.circleMarker(
-                [36.08333, 9.36667],
-                {"bubblingMouseEvents": true, "color": "#ff6600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
-        
-    
-        var popup_fd872e329479909925eff5211b608b6d = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_7310530e7ac48cc0c34d858d338212da = $(`<div id="html_7310530e7ac48cc0c34d858d338212da" style="width: 100.0%; height: 100.0%;"><b>🏙️ silyana</b><br>Algorithm: GBFS</div>`)[0];
-                popup_fd872e329479909925eff5211b608b6d.setContent(html_7310530e7ac48cc0c34d858d338212da);
-            
-        
-
-        circle_marker_5c454b6d25e14c0dcbf4b17c2e10ff8b.bindPopup(popup_fd872e329479909925eff5211b608b6d)
-        ;
-
-        
-    
-    
-            circle_marker_5c454b6d25e14c0dcbf4b17c2e10ff8b.bindTooltip(
-                `<div>
-                     silyana
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_78558dd436d2c0899deda6a34dbae238 = L.circleMarker(
-                [35.68, 10.1],
-                {"bubblingMouseEvents": true, "color": "#ff6600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
-        
-    
-        var popup_082c6f0999bc485c67a0527d1f107f9c = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_ef5c661fee1e0d4517fe5805708037de = $(`<div id="html_ef5c661fee1e0d4517fe5805708037de" style="width: 100.0%; height: 100.0%;"><b>🏙️ kairouan</b><br>Algorithm: GBFS</div>`)[0];
-                popup_082c6f0999bc485c67a0527d1f107f9c.setContent(html_ef5c661fee1e0d4517fe5805708037de);
-            
-        
-
-        circle_marker_78558dd436d2c0899deda6a34dbae238.bindPopup(popup_082c6f0999bc485c67a0527d1f107f9c)
-        ;
-
-        
-    
-    
-            circle_marker_78558dd436d2c0899deda6a34dbae238.bindTooltip(
-                `<div>
-                     kairouan
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_6513059715d1f57463505fe08486527c = L.circleMarker(
-                [35.82556, 10.64111],
-                {"bubblingMouseEvents": true, "color": "#ff6600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
-        
-    
-        var popup_d3cc7b8500b056143b1efd178b28c706 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_5f051fb0264272c9d972d1957c24aee0 = $(`<div id="html_5f051fb0264272c9d972d1957c24aee0" style="width: 100.0%; height: 100.0%;"><b>🏙️ sousse</b><br>Algorithm: GBFS</div>`)[0];
-                popup_d3cc7b8500b056143b1efd178b28c706.setContent(html_5f051fb0264272c9d972d1957c24aee0);
-            
-        
-
-        circle_marker_6513059715d1f57463505fe08486527c.bindPopup(popup_d3cc7b8500b056143b1efd178b28c706)
-        ;
-
-        
-    
-    
-            circle_marker_6513059715d1f57463505fe08486527c.bindTooltip(
-                `<div>
-                     sousse
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_89337577276e8ec8a30a9e71d6756552 = L.marker(
-                [35.568043061409355, 10.612785025111124],
-                {
-}
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
-        
-    
-            var icon_0cf60efbbd887bd0c2f6891da8c6984e = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_70e16dd44999888e0bad3d4eb115cf7e = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_44d97c797de4e75e37f22b7ef9af8efc = $(`<div id="html_44d97c797de4e75e37f22b7ef9af8efc" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: aire de service borjine<br>Type: slow<br>Power: 22.0 kW<br>Used by: GBFS</div>`)[0];
-                popup_70e16dd44999888e0bad3d4eb115cf7e.setContent(html_44d97c797de4e75e37f22b7ef9af8efc);
-            
-        
-
-        marker_89337577276e8ec8a30a9e71d6756552.bindPopup(popup_70e16dd44999888e0bad3d4eb115cf7e)
-        ;
-
-        
-    
-    
-            marker_89337577276e8ec8a30a9e71d6756552.bindTooltip(
-                `<div>
-                     ⚡ aire de service borjine (22.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_89337577276e8ec8a30a9e71d6756552.setIcon(icon_0cf60efbbd887bd0c2f6891da8c6984e);
-            
-    
-            var marker_213f4f7a04b25a74606cf68ab81b661d = L.marker(
-                [35.84049320890155, 10.622152316586837],
-                {
-}
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
-        
-    
-            var icon_24021e278addc9cc396f5819f2d42b4b = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_37b9fb9bceba258b87443946df8706eb = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_82bac8fd4fe666b998f59e6ad59f2038 = $(`<div id="html_82bac8fd4fe666b998f59e6ad59f2038" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: total<br>Type: slow<br>Power: 22.0 kW<br>Used by: GBFS</div>`)[0];
-                popup_37b9fb9bceba258b87443946df8706eb.setContent(html_82bac8fd4fe666b998f59e6ad59f2038);
-            
-        
-
-        marker_213f4f7a04b25a74606cf68ab81b661d.bindPopup(popup_37b9fb9bceba258b87443946df8706eb)
-        ;
-
-        
-    
-    
-            marker_213f4f7a04b25a74606cf68ab81b661d.bindTooltip(
-                `<div>
-                     ⚡ total (22.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_213f4f7a04b25a74606cf68ab81b661d.setIcon(icon_24021e278addc9cc396f5819f2d42b4b);
-            
-    
-            var circle_marker_f5c464ff544f30d9e1a72a6fdaf9280d = L.circleMarker(
+            var marker_fe9d2bc52f2dabaae27bbf96aa0645bf = L.marker(
                 [34.74056, 10.76028],
-                {"bubblingMouseEvents": true, "color": "#ff6600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
-        
-    
-        var popup_add29c8a82a3a6f4c0abd1a091d77726 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_92dfbfbea894bac6ec155753bf970c7e = $(`<div id="html_92dfbfbea894bac6ec155753bf970c7e" style="width: 100.0%; height: 100.0%;"><b>🏙️ sfax</b><br>Algorithm: GBFS</div>`)[0];
-                popup_add29c8a82a3a6f4c0abd1a091d77726.setContent(html_92dfbfbea894bac6ec155753bf970c7e);
-            
-        
-
-        circle_marker_f5c464ff544f30d9e1a72a6fdaf9280d.bindPopup(popup_add29c8a82a3a6f4c0abd1a091d77726)
-        ;
-
-        
-    
-    
-            circle_marker_f5c464ff544f30d9e1a72a6fdaf9280d.bindTooltip(
-                `<div>
-                     sfax
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_08014f4fd2a05c4fc6c256026c5df683 = L.circleMarker(
-                [33.88333, 10.11667],
-                {"bubblingMouseEvents": true, "color": "#ff6600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
-        
-    
-        var popup_adb59b23f85c6031c6300576f4953df0 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_a208851d2138d188d22b2c33ba1b5d8a = $(`<div id="html_a208851d2138d188d22b2c33ba1b5d8a" style="width: 100.0%; height: 100.0%;"><b>🏙️ gabes</b><br>Algorithm: GBFS</div>`)[0];
-                popup_adb59b23f85c6031c6300576f4953df0.setContent(html_a208851d2138d188d22b2c33ba1b5d8a);
-            
-        
-
-        circle_marker_08014f4fd2a05c4fc6c256026c5df683.bindPopup(popup_adb59b23f85c6031c6300576f4953df0)
-        ;
-
-        
-    
-    
-            circle_marker_08014f4fd2a05c4fc6c256026c5df683.bindTooltip(
-                `<div>
-                     gabes
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_a6f17d57e49547b32b1ae87dbc189a14 = L.marker(
-                [33.89577579000985, 10.075005711477388],
                 {
 }
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
+            ).addTo(feature_group_33e49f386344d2a9c01a671a1411437e);
         
     
-            var icon_9488dc0fc263b1f2e36ccda494eaf27d = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "flash",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-        
-    
-        var popup_90a3a1945c8fb38845b2fc0e853c4e1e = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_d01d29aa46e10cce10f1d09bc96ef9c2 = $(`<div id="html_d01d29aa46e10cce10f1d09bc96ef9c2" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: route nationale 1<br>Type: slow<br>Power: 22.0 kW<br>Used by: GBFS</div>`)[0];
-                popup_90a3a1945c8fb38845b2fc0e853c4e1e.setContent(html_d01d29aa46e10cce10f1d09bc96ef9c2);
-            
-        
-
-        marker_a6f17d57e49547b32b1ae87dbc189a14.bindPopup(popup_90a3a1945c8fb38845b2fc0e853c4e1e)
-        ;
-
-        
-    
-    
-            marker_a6f17d57e49547b32b1ae87dbc189a14.bindTooltip(
-                `<div>
-                     ⚡ route nationale 1 (22.0kW)
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                marker_a6f17d57e49547b32b1ae87dbc189a14.setIcon(icon_9488dc0fc263b1f2e36ccda494eaf27d);
-            
-    
-            var circle_marker_8ccd3949ac5ae15b64e120dccefb7757 = L.circleMarker(
-                [33.35, 10.49],
-                {"bubblingMouseEvents": true, "color": "#ff6600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
-        
-    
-        var popup_c8a26787cecb8f6c41b847ea22665e52 = L.popup({
-  "maxWidth": 200,
-});
-
-        
-            
-                var html_fd51e28f6cab0d61591a0dd6f9d2f805 = $(`<div id="html_fd51e28f6cab0d61591a0dd6f9d2f805" style="width: 100.0%; height: 100.0%;"><b>🏙️ medenine</b><br>Algorithm: GBFS</div>`)[0];
-                popup_c8a26787cecb8f6c41b847ea22665e52.setContent(html_fd51e28f6cab0d61591a0dd6f9d2f805);
-            
-        
-
-        circle_marker_8ccd3949ac5ae15b64e120dccefb7757.bindPopup(popup_c8a26787cecb8f6c41b847ea22665e52)
-        ;
-
-        
-    
-    
-            circle_marker_8ccd3949ac5ae15b64e120dccefb7757.bindTooltip(
-                `<div>
-                     medenine
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var marker_03c12dae53a367d28ad663e9f4d1f55d = L.marker(
-                [32.93333, 10.45],
-                {
-}
-            ).addTo(feature_group_bb40586003a36b4ebc7e8901594931cb);
-        
-    
-            var icon_bca14f664d4941cc32e3d7777acfd33a = L.AwesomeMarkers.icon(
+            var icon_4a504dc7c7d2d35bee47154fbd77ff39 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "red",
   "iconColor": "white",
@@ -2175,26 +431,26 @@
             );
         
     
-        var popup_d6671c2cfce3e0210f8af6f60e8eb4ba = L.popup({
+        var popup_b54e12c3118d38a8887a661044eae87d = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_7fa346be5326a6e98004eb4374e351a7 = $(`<div id="html_7fa346be5326a6e98004eb4374e351a7" style="width: 100.0%; height: 100.0%;"><b>🔴 GOAL</b><br>tataouine</div>`)[0];
-                popup_d6671c2cfce3e0210f8af6f60e8eb4ba.setContent(html_7fa346be5326a6e98004eb4374e351a7);
+                var html_d94a6f53101efd6910c98184dbd2578f = $(`<div id="html_d94a6f53101efd6910c98184dbd2578f" style="width: 100.0%; height: 100.0%;"><b>🔴 GOAL</b><br>sfax</div>`)[0];
+                popup_b54e12c3118d38a8887a661044eae87d.setContent(html_d94a6f53101efd6910c98184dbd2578f);
             
         
 
-        marker_03c12dae53a367d28ad663e9f4d1f55d.bindPopup(popup_d6671c2cfce3e0210f8af6f60e8eb4ba)
+        marker_fe9d2bc52f2dabaae27bbf96aa0645bf.bindPopup(popup_b54e12c3118d38a8887a661044eae87d)
         ;
 
         
     
     
-            marker_03c12dae53a367d28ad663e9f4d1f55d.bindTooltip(
+            marker_fe9d2bc52f2dabaae27bbf96aa0645bf.bindTooltip(
                 `<div>
-                     GOAL: tataouine
+                     GOAL: sfax
                  </div>`,
                 {
   "sticky": true,
@@ -2202,31 +458,200 @@
             );
         
     
-                marker_03c12dae53a367d28ad663e9f4d1f55d.setIcon(icon_bca14f664d4941cc32e3d7777acfd33a);
+                marker_fe9d2bc52f2dabaae27bbf96aa0645bf.setIcon(icon_4a504dc7c7d2d35bee47154fbd77ff39);
             
     
-            feature_group_bb40586003a36b4ebc7e8901594931cb.addTo(map_fe636c9ef40ee173111011cb854c513e);
+            feature_group_33e49f386344d2a9c01a671a1411437e.addTo(map_34e1da9353718bf7d65c088487396962);
         
     
-            var layer_control_059f013ff64c4c1108089725446135a1_layers = {
+            var feature_group_1d2ac34b8d4af378a7fbaca47ff862a7 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var poly_line_250e933959b18e9e5d28166fa72b5ba0 = L.polyline(
+                [[36.80278, 10.17972], [35.9032998695984, 10.544724586897246], [34.74056, 10.76028]],
+                {"bubblingMouseEvents": true, "color": "#ff6600", "dashArray": "8 4", "dashOffset": null, "fill": false, "fillColor": "#ff6600", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(feature_group_1d2ac34b8d4af378a7fbaca47ff862a7);
+        
+    
+            poly_line_250e933959b18e9e5d28166fa72b5ba0.bindTooltip(
+                `<div>
+                     GBFS route
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_476917b9da8ad52076eed17adfdb2423 = L.marker(
+                [36.80278, 10.17972],
+                {
+}
+            ).addTo(feature_group_1d2ac34b8d4af378a7fbaca47ff862a7);
+        
+    
+            var icon_bc96d2f794e94b26299b97d52a0548fa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "play",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2f24544b3167aeb4bee3c12d6bfd1b46 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_82d97accbcfd2c2b9289202c15fbc578 = $(`<div id="html_82d97accbcfd2c2b9289202c15fbc578" style="width: 100.0%; height: 100.0%;"><b>🟢 START</b><br>tunis</div>`)[0];
+                popup_2f24544b3167aeb4bee3c12d6bfd1b46.setContent(html_82d97accbcfd2c2b9289202c15fbc578);
+            
+        
+
+        marker_476917b9da8ad52076eed17adfdb2423.bindPopup(popup_2f24544b3167aeb4bee3c12d6bfd1b46)
+        ;
+
+        
+    
+    
+            marker_476917b9da8ad52076eed17adfdb2423.bindTooltip(
+                `<div>
+                     START: tunis
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_476917b9da8ad52076eed17adfdb2423.setIcon(icon_bc96d2f794e94b26299b97d52a0548fa);
+            
+    
+            var marker_5193d3439a6c56aeef00d30f84a978b4 = L.marker(
+                [35.9032998695984, 10.544724586897246],
+                {
+}
+            ).addTo(feature_group_1d2ac34b8d4af378a7fbaca47ff862a7);
+        
+    
+            var icon_703e1134af512f3495fd9fa372a5c60d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flash",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fc2717b816f089cd1e894956135781df = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_f862e40b3af5b12a4dffbc9ad5ce6b08 = $(`<div id="html_f862e40b3af5b12a4dffbc9ad5ce6b08" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: mall of sousse<br>Type: slow<br>Power: 22.0 kW<br>Used by: GBFS</div>`)[0];
+                popup_fc2717b816f089cd1e894956135781df.setContent(html_f862e40b3af5b12a4dffbc9ad5ce6b08);
+            
+        
+
+        marker_5193d3439a6c56aeef00d30f84a978b4.bindPopup(popup_fc2717b816f089cd1e894956135781df)
+        ;
+
+        
+    
+    
+            marker_5193d3439a6c56aeef00d30f84a978b4.bindTooltip(
+                `<div>
+                     ⚡ mall of sousse (22.0kW)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5193d3439a6c56aeef00d30f84a978b4.setIcon(icon_703e1134af512f3495fd9fa372a5c60d);
+            
+    
+            var marker_2d5c6bf86e6a9fb475581c3952178ad6 = L.marker(
+                [34.74056, 10.76028],
+                {
+}
+            ).addTo(feature_group_1d2ac34b8d4af378a7fbaca47ff862a7);
+        
+    
+            var icon_b8f21e428bfbcdf323d65b50b2b50a0a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b439828d24d3025ffa00025f357b52ff = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_7318b85901547ebefad7ca2907761dc4 = $(`<div id="html_7318b85901547ebefad7ca2907761dc4" style="width: 100.0%; height: 100.0%;"><b>🔴 GOAL</b><br>sfax</div>`)[0];
+                popup_b439828d24d3025ffa00025f357b52ff.setContent(html_7318b85901547ebefad7ca2907761dc4);
+            
+        
+
+        marker_2d5c6bf86e6a9fb475581c3952178ad6.bindPopup(popup_b439828d24d3025ffa00025f357b52ff)
+        ;
+
+        
+    
+    
+            marker_2d5c6bf86e6a9fb475581c3952178ad6.bindTooltip(
+                `<div>
+                     GOAL: sfax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2d5c6bf86e6a9fb475581c3952178ad6.setIcon(icon_b8f21e428bfbcdf323d65b50b2b50a0a);
+            
+    
+            feature_group_1d2ac34b8d4af378a7fbaca47ff862a7.addTo(map_34e1da9353718bf7d65c088487396962);
+        
+    
+            var layer_control_6c1d45bb00d11cc571964496c7ee980f_layers = {
                 base_layers : {
-                    "cartodbdarkmatter" : tile_layer_58ab7d7e297684c1d0f0e66e5e044ec0,
+                    "cartodbdarkmatter" : tile_layer_e3259c4f1490e298046d0fea68230d87,
                 },
                 overlays :  {
-                    "\ud83d\udd35 BFS route" : feature_group_ca8101ca899e56eb408243d3c0188874,
-                    "\ud83d\udd35 A* route" : feature_group_801d41bf19b327fdc9b31dc15ae82f76,
-                    "\ud83d\udd35 GBFS route" : feature_group_bb40586003a36b4ebc7e8901594931cb,
+                    "\ud83d\udd35 BFS route" : feature_group_c96f6b6f5f092c415dcc982181dfc282,
+                    "\ud83d\udd35 A* route" : feature_group_33e49f386344d2a9c01a671a1411437e,
+                    "\ud83d\udd35 GBFS route" : feature_group_1d2ac34b8d4af378a7fbaca47ff862a7,
                 },
             };
-            let layer_control_059f013ff64c4c1108089725446135a1 = L.control.layers(
-                layer_control_059f013ff64c4c1108089725446135a1_layers.base_layers,
-                layer_control_059f013ff64c4c1108089725446135a1_layers.overlays,
+            let layer_control_6c1d45bb00d11cc571964496c7ee980f = L.control.layers(
+                layer_control_6c1d45bb00d11cc571964496c7ee980f_layers.base_layers,
+                layer_control_6c1d45bb00d11cc571964496c7ee980f_layers.overlays,
                 {
   "position": "topright",
   "collapsed": false,
   "autoZIndex": true,
 }
-            ).addTo(map_fe636c9ef40ee173111011cb854c513e);
+            ).addTo(map_34e1da9353718bf7d65c088487396962);
 
         
 </script>
