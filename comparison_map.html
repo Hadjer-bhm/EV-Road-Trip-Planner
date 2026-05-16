@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_53a78a36e9bed2bc9b4c8da3a390031b {
+                #map_7ba3fdda999850e3aca12e63a7d46cfd {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -60,11 +60,11 @@
                 min-width: 340px;">
         <b style="font-size:14px;">📊 Comparison Summary</b><br><br>
         <span style="color:#00d4ff;"><b>BFS :</b></span>
-            281.1 km | 2h 52min | 1 stop(s) | 64 nodes<br><br>
+            353.9 km | 4h 23min | 1 stop(s) | 193 nodes<br><br>
         <span style="color:#00ff88;"><b>A*&nbsp; :</b></span>
-            281.9 km | 2h 30min | 0 stop(s) | 961 nodes<br><br>
+            353.9 km | 4h 37min | 1 stop(s) | 2711 nodes<br><br>
         <span style="color:#ff6600;"><b>GBFS:</b></span>
-            319.3 km | 2h 51min | 0 stop(s) | 4 nodes<br>
+            362.4 km | 4h 41min | 1 stop(s) | 9 nodes<br>
     </div>
     
     
@@ -82,16 +82,16 @@
     </div>
     
     
-            <div class="folium-map" id="map_53a78a36e9bed2bc9b4c8da3a390031b" ></div>
+            <div class="folium-map" id="map_7ba3fdda999850e3aca12e63a7d46cfd" ></div>
         
 </body>
 <script>
     
     
-            var map_53a78a36e9bed2bc9b4c8da3a390031b = L.map(
-                "map_53a78a36e9bed2bc9b4c8da3a390031b",
+            var map_7ba3fdda999850e3aca12e63a7d46cfd = L.map(
+                "map_7ba3fdda999850e3aca12e63a7d46cfd",
                 {
-                    center: [35.990228575174385, 10.05021165847251],
+                    center: [36.29503693461143, 10.036667273318677],
                     crs: L.CRS.EPSG3857,
                     ...{
   "zoom": 8,
@@ -106,7 +106,7 @@
 
         
     
-            var tile_layer_de13675deaeb1da24f375e9e030cef36 = L.tileLayer(
+            var tile_layer_fbe4b3e9b7c2e851df4e8072e1585d1e = L.tileLayer(
                 "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
                 {
   "minZoom": 0,
@@ -123,22 +123,22 @@
             );
         
     
-            tile_layer_de13675deaeb1da24f375e9e030cef36.addTo(map_53a78a36e9bed2bc9b4c8da3a390031b);
+            tile_layer_fbe4b3e9b7c2e851df4e8072e1585d1e.addTo(map_7ba3fdda999850e3aca12e63a7d46cfd);
         
     
-            var feature_group_e0a4eb75528abed2bec9858a986adc25 = L.featureGroup(
+            var feature_group_3ed228c46c0b4806b875f5e9f9847e20 = L.featureGroup(
                 {
 }
             );
         
     
-            var poly_line_9d763d9b7635a3863b9f2ecffb46e9ac = L.polyline(
-                [[36.80278, 10.17972], [36.247161607668616, 10.425836973245396], [35.68, 10.1], [35.04028, 9.49361]],
+            var poly_line_511147046042f0be7d78dc87c998c891 = L.polyline(
+                [[37.29, 9.87], [36.8625, 10.19556], [36.80278, 10.17972], [36.247161607668616, 10.425836973245396], [35.68, 10.1], [35.04028, 9.49361]],
                 {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#00d4ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 6}
-            ).addTo(feature_group_e0a4eb75528abed2bec9858a986adc25);
+            ).addTo(feature_group_3ed228c46c0b4806b875f5e9f9847e20);
         
     
-            poly_line_9d763d9b7635a3863b9f2ecffb46e9ac.bindTooltip(
+            poly_line_511147046042f0be7d78dc87c998c891.bindTooltip(
                 `<div>
                      BFS route
                  </div>`,
@@ -148,14 +148,14 @@
             );
         
     
-            var marker_ac8a4cd9435e88b038309bf00dc18372 = L.marker(
-                [36.80278, 10.17972],
+            var marker_838504d09a58f8acb1abd02f856f0523 = L.marker(
+                [37.29, 9.87],
                 {
 }
-            ).addTo(feature_group_e0a4eb75528abed2bec9858a986adc25);
+            ).addTo(feature_group_3ed228c46c0b4806b875f5e9f9847e20);
         
     
-            var icon_e52dff37c3d33136a8b79f28a32d3b1d = L.AwesomeMarkers.icon(
+            var icon_ed3e40823b4aaf67ceb890cc5d583f12 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -166,26 +166,26 @@
             );
         
     
-        var popup_77f24eeab0b02b85c423a5cab8d5f0cb = L.popup({
+        var popup_54fc639e057985f6c419f8fcf3e94e83 = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_20f0b91c66d90bedc257388eeb108ba7 = $(`<div id="html_20f0b91c66d90bedc257388eeb108ba7" style="width: 100.0%; height: 100.0%;"><b>🟢 START</b><br>tunis</div>`)[0];
-                popup_77f24eeab0b02b85c423a5cab8d5f0cb.setContent(html_20f0b91c66d90bedc257388eeb108ba7);
+                var html_83998acf3742de045a6bd0281a5e1f82 = $(`<div id="html_83998acf3742de045a6bd0281a5e1f82" style="width: 100.0%; height: 100.0%;"><b>🟢 START</b><br>bizerte</div>`)[0];
+                popup_54fc639e057985f6c419f8fcf3e94e83.setContent(html_83998acf3742de045a6bd0281a5e1f82);
             
         
 
-        marker_ac8a4cd9435e88b038309bf00dc18372.bindPopup(popup_77f24eeab0b02b85c423a5cab8d5f0cb)
+        marker_838504d09a58f8acb1abd02f856f0523.bindPopup(popup_54fc639e057985f6c419f8fcf3e94e83)
         ;
 
         
     
     
-            marker_ac8a4cd9435e88b038309bf00dc18372.bindTooltip(
+            marker_838504d09a58f8acb1abd02f856f0523.bindTooltip(
                 `<div>
-                     START: tunis
+                     START: bizerte
                  </div>`,
                 {
   "sticky": true,
@@ -193,17 +193,83 @@
             );
         
     
-                marker_ac8a4cd9435e88b038309bf00dc18372.setIcon(icon_e52dff37c3d33136a8b79f28a32d3b1d);
+                marker_838504d09a58f8acb1abd02f856f0523.setIcon(icon_ed3e40823b4aaf67ceb890cc5d583f12);
             
     
-            var marker_92885da5e4727d67a4afa9f600208977 = L.marker(
+            var circle_marker_07ba9d2120434e589787f60bee87745c = L.circleMarker(
+                [36.8625, 10.19556],
+                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00d4ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_3ed228c46c0b4806b875f5e9f9847e20);
+        
+    
+        var popup_cac1d895f2ffc8628c15e884948e8d47 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_46dfc3d1b53c2455504a360982896434 = $(`<div id="html_46dfc3d1b53c2455504a360982896434" style="width: 100.0%; height: 100.0%;"><b>🏙️ ariana</b><br>Algorithm: BFS</div>`)[0];
+                popup_cac1d895f2ffc8628c15e884948e8d47.setContent(html_46dfc3d1b53c2455504a360982896434);
+            
+        
+
+        circle_marker_07ba9d2120434e589787f60bee87745c.bindPopup(popup_cac1d895f2ffc8628c15e884948e8d47)
+        ;
+
+        
+    
+    
+            circle_marker_07ba9d2120434e589787f60bee87745c.bindTooltip(
+                `<div>
+                     ariana
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1a2183d4192f24f42f76846cd207e7bc = L.circleMarker(
+                [36.80278, 10.17972],
+                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00d4ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_3ed228c46c0b4806b875f5e9f9847e20);
+        
+    
+        var popup_5465dec574525ff0f5c7fa82b4fa99d4 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_0c2cc2ab47fb056825f44c6d42ed250d = $(`<div id="html_0c2cc2ab47fb056825f44c6d42ed250d" style="width: 100.0%; height: 100.0%;"><b>🏙️ tunis</b><br>Algorithm: BFS</div>`)[0];
+                popup_5465dec574525ff0f5c7fa82b4fa99d4.setContent(html_0c2cc2ab47fb056825f44c6d42ed250d);
+            
+        
+
+        circle_marker_1a2183d4192f24f42f76846cd207e7bc.bindPopup(popup_5465dec574525ff0f5c7fa82b4fa99d4)
+        ;
+
+        
+    
+    
+            circle_marker_1a2183d4192f24f42f76846cd207e7bc.bindTooltip(
+                `<div>
+                     tunis
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_0eb473e6c3b3532d42329d69106c1c36 = L.marker(
                 [36.247161607668616, 10.425836973245396],
                 {
 }
-            ).addTo(feature_group_e0a4eb75528abed2bec9858a986adc25);
+            ).addTo(feature_group_3ed228c46c0b4806b875f5e9f9847e20);
         
     
-            var icon_5b8b19535db47fb827d62a3ab73eda79 = L.AwesomeMarkers.icon(
+            var icon_d9411e9588fa4bf2e9573117b5cfca26 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "orange",
   "iconColor": "white",
@@ -214,24 +280,24 @@
             );
         
     
-        var popup_e2b167676e51743abd38ceb09db9be9b = L.popup({
+        var popup_559837782170ac2a0049f0099eaf1a8c = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_3fe77b124f9de0f45b85872d61178c33 = $(`<div id="html_3fe77b124f9de0f45b85872d61178c33" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: shell sidi khelifa - direction tunis<br>Type: medium<br>Power: 50.0 kW<br>Used by: BFS</div>`)[0];
-                popup_e2b167676e51743abd38ceb09db9be9b.setContent(html_3fe77b124f9de0f45b85872d61178c33);
+                var html_a74763794b483dd12bc651e36dfa4053 = $(`<div id="html_a74763794b483dd12bc651e36dfa4053" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: shell sidi khelifa - direction tunis<br>Type: medium<br>Power: 50.0 kW<br>Used by: BFS</div>`)[0];
+                popup_559837782170ac2a0049f0099eaf1a8c.setContent(html_a74763794b483dd12bc651e36dfa4053);
             
         
 
-        marker_92885da5e4727d67a4afa9f600208977.bindPopup(popup_e2b167676e51743abd38ceb09db9be9b)
+        marker_0eb473e6c3b3532d42329d69106c1c36.bindPopup(popup_559837782170ac2a0049f0099eaf1a8c)
         ;
 
         
     
     
-            marker_92885da5e4727d67a4afa9f600208977.bindTooltip(
+            marker_0eb473e6c3b3532d42329d69106c1c36.bindTooltip(
                 `<div>
                      ⚡ shell sidi khelifa - direction tunis (50.0kW)
                  </div>`,
@@ -241,33 +307,33 @@
             );
         
     
-                marker_92885da5e4727d67a4afa9f600208977.setIcon(icon_5b8b19535db47fb827d62a3ab73eda79);
+                marker_0eb473e6c3b3532d42329d69106c1c36.setIcon(icon_d9411e9588fa4bf2e9573117b5cfca26);
             
     
-            var circle_marker_a517d79e7ee102822bcff8facf0db960 = L.circleMarker(
+            var circle_marker_0a8bd7f82e0f53e8f6bb0bd4148cec88 = L.circleMarker(
                 [35.68, 10.1],
                 {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00d4ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_e0a4eb75528abed2bec9858a986adc25);
+            ).addTo(feature_group_3ed228c46c0b4806b875f5e9f9847e20);
         
     
-        var popup_b27817bf78d90b077205c570a75aed90 = L.popup({
+        var popup_7a5c034cc756f4c88f5ce35787ba4b90 = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_0b198f1ea062333b185df40e10ffc2bc = $(`<div id="html_0b198f1ea062333b185df40e10ffc2bc" style="width: 100.0%; height: 100.0%;"><b>🏙️ kairouan</b><br>Algorithm: BFS</div>`)[0];
-                popup_b27817bf78d90b077205c570a75aed90.setContent(html_0b198f1ea062333b185df40e10ffc2bc);
+                var html_98fc81516c11453e5a7fbc262cad52f7 = $(`<div id="html_98fc81516c11453e5a7fbc262cad52f7" style="width: 100.0%; height: 100.0%;"><b>🏙️ kairouan</b><br>Algorithm: BFS</div>`)[0];
+                popup_7a5c034cc756f4c88f5ce35787ba4b90.setContent(html_98fc81516c11453e5a7fbc262cad52f7);
             
         
 
-        circle_marker_a517d79e7ee102822bcff8facf0db960.bindPopup(popup_b27817bf78d90b077205c570a75aed90)
+        circle_marker_0a8bd7f82e0f53e8f6bb0bd4148cec88.bindPopup(popup_7a5c034cc756f4c88f5ce35787ba4b90)
         ;
 
         
     
     
-            circle_marker_a517d79e7ee102822bcff8facf0db960.bindTooltip(
+            circle_marker_0a8bd7f82e0f53e8f6bb0bd4148cec88.bindTooltip(
                 `<div>
                      kairouan
                  </div>`,
@@ -277,14 +343,14 @@
             );
         
     
-            var marker_7bffaa13c0e5571b96a9eb37aec3996c = L.marker(
+            var marker_b7d964868bbec867e4bc073b393b93cd = L.marker(
                 [35.04028, 9.49361],
                 {
 }
-            ).addTo(feature_group_e0a4eb75528abed2bec9858a986adc25);
+            ).addTo(feature_group_3ed228c46c0b4806b875f5e9f9847e20);
         
     
-            var icon_557facc27cbbdb59a005dc0f689bb434 = L.AwesomeMarkers.icon(
+            var icon_87e54aa0eddf4645e47274bd3dd1157a = L.AwesomeMarkers.icon(
                 {
   "markerColor": "red",
   "iconColor": "white",
@@ -295,24 +361,24 @@
             );
         
     
-        var popup_c41c5a67ccc6acd8ec5978a57c80b2dd = L.popup({
+        var popup_7225d5758b9fa2fbcf5b90715b79bf7b = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_374a953c7d57eeba90c62a915b9d8d95 = $(`<div id="html_374a953c7d57eeba90c62a915b9d8d95" style="width: 100.0%; height: 100.0%;"><b>🔴 GOAL</b><br>sidi bouzid</div>`)[0];
-                popup_c41c5a67ccc6acd8ec5978a57c80b2dd.setContent(html_374a953c7d57eeba90c62a915b9d8d95);
+                var html_fd058e48ed3126fc83d0e32a6dbff499 = $(`<div id="html_fd058e48ed3126fc83d0e32a6dbff499" style="width: 100.0%; height: 100.0%;"><b>🔴 GOAL</b><br>sidi bouzid</div>`)[0];
+                popup_7225d5758b9fa2fbcf5b90715b79bf7b.setContent(html_fd058e48ed3126fc83d0e32a6dbff499);
             
         
 
-        marker_7bffaa13c0e5571b96a9eb37aec3996c.bindPopup(popup_c41c5a67ccc6acd8ec5978a57c80b2dd)
+        marker_b7d964868bbec867e4bc073b393b93cd.bindPopup(popup_7225d5758b9fa2fbcf5b90715b79bf7b)
         ;
 
         
     
     
-            marker_7bffaa13c0e5571b96a9eb37aec3996c.bindTooltip(
+            marker_b7d964868bbec867e4bc073b393b93cd.bindTooltip(
                 `<div>
                      GOAL: sidi bouzid
                  </div>`,
@@ -322,25 +388,25 @@
             );
         
     
-                marker_7bffaa13c0e5571b96a9eb37aec3996c.setIcon(icon_557facc27cbbdb59a005dc0f689bb434);
+                marker_b7d964868bbec867e4bc073b393b93cd.setIcon(icon_87e54aa0eddf4645e47274bd3dd1157a);
             
     
-            feature_group_e0a4eb75528abed2bec9858a986adc25.addTo(map_53a78a36e9bed2bc9b4c8da3a390031b);
+            feature_group_3ed228c46c0b4806b875f5e9f9847e20.addTo(map_7ba3fdda999850e3aca12e63a7d46cfd);
         
     
-            var feature_group_aee9914fbc8856596d5163d06adc1a36 = L.featureGroup(
+            var feature_group_cc7fc1e55a60b76c33c56dcf8c6e5e17 = L.featureGroup(
                 {
 }
             );
         
     
-            var poly_line_1223545a16a0d4316417079e1f6d52f8 = L.polyline(
-                [[36.80278, 10.17972], [36.75333, 10.2222], [36.4, 10.14], [35.68, 10.1], [35.04028, 9.49361]],
+            var poly_line_736cb5a0ba3ba6727cc9d7c1dd95ff8f = L.polyline(
+                [[37.29, 9.87], [36.8625, 10.19556], [36.80278, 10.17972], [36.247161607668616, 10.425836973245396], [35.68, 10.1], [35.04028, 9.49361]],
                 {"bubblingMouseEvents": true, "color": "#00ff88", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#00ff88", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 6}
-            ).addTo(feature_group_aee9914fbc8856596d5163d06adc1a36);
+            ).addTo(feature_group_cc7fc1e55a60b76c33c56dcf8c6e5e17);
         
     
-            poly_line_1223545a16a0d4316417079e1f6d52f8.bindTooltip(
+            poly_line_736cb5a0ba3ba6727cc9d7c1dd95ff8f.bindTooltip(
                 `<div>
                      A* route
                  </div>`,
@@ -350,14 +416,14 @@
             );
         
     
-            var marker_17f42f112a714c437ef021c64d761cfa = L.marker(
-                [36.80278, 10.17972],
+            var marker_6b2d5521948d932264b40603e8f97675 = L.marker(
+                [37.29, 9.87],
                 {
 }
-            ).addTo(feature_group_aee9914fbc8856596d5163d06adc1a36);
+            ).addTo(feature_group_cc7fc1e55a60b76c33c56dcf8c6e5e17);
         
     
-            var icon_110a6a525e0dde63d01d90151f842e71 = L.AwesomeMarkers.icon(
+            var icon_ba8d8b8abb50c22938931fdb285f5b5e = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -368,26 +434,26 @@
             );
         
     
-        var popup_16d57fcaa5b72bd79a82d3e9bc52ae5f = L.popup({
+        var popup_8a005e46adea1cf608d9cb55c74fff63 = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_1e3f9d2a979477aeabced08d35226056 = $(`<div id="html_1e3f9d2a979477aeabced08d35226056" style="width: 100.0%; height: 100.0%;"><b>🟢 START</b><br>tunis</div>`)[0];
-                popup_16d57fcaa5b72bd79a82d3e9bc52ae5f.setContent(html_1e3f9d2a979477aeabced08d35226056);
+                var html_3c12623f0c485acad554ce14c617327f = $(`<div id="html_3c12623f0c485acad554ce14c617327f" style="width: 100.0%; height: 100.0%;"><b>🟢 START</b><br>bizerte</div>`)[0];
+                popup_8a005e46adea1cf608d9cb55c74fff63.setContent(html_3c12623f0c485acad554ce14c617327f);
             
         
 
-        marker_17f42f112a714c437ef021c64d761cfa.bindPopup(popup_16d57fcaa5b72bd79a82d3e9bc52ae5f)
+        marker_6b2d5521948d932264b40603e8f97675.bindPopup(popup_8a005e46adea1cf608d9cb55c74fff63)
         ;
 
         
     
     
-            marker_17f42f112a714c437ef021c64d761cfa.bindTooltip(
+            marker_6b2d5521948d932264b40603e8f97675.bindTooltip(
                 `<div>
-                     START: tunis
+                     START: bizerte
                  </div>`,
                 {
   "sticky": true,
@@ -395,35 +461,35 @@
             );
         
     
-                marker_17f42f112a714c437ef021c64d761cfa.setIcon(icon_110a6a525e0dde63d01d90151f842e71);
+                marker_6b2d5521948d932264b40603e8f97675.setIcon(icon_ba8d8b8abb50c22938931fdb285f5b5e);
             
     
-            var circle_marker_2fe63f525120b6875ca0f43ffbb8a4ff = L.circleMarker(
-                [36.75333, 10.2222],
+            var circle_marker_b24754c47b1e6019e3302c0cef3a1af3 = L.circleMarker(
+                [36.8625, 10.19556],
                 {"bubblingMouseEvents": true, "color": "#00ff88", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff88", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_aee9914fbc8856596d5163d06adc1a36);
+            ).addTo(feature_group_cc7fc1e55a60b76c33c56dcf8c6e5e17);
         
     
-        var popup_876c1bdafa0704014061aa6fc267709f = L.popup({
+        var popup_57cbb1e3b507a0e2a0650ca27c6de9fe = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_0bd81308001d6db491138cefeedd1fd8 = $(`<div id="html_0bd81308001d6db491138cefeedd1fd8" style="width: 100.0%; height: 100.0%;"><b>🏙️ ben arous</b><br>Algorithm: A*</div>`)[0];
-                popup_876c1bdafa0704014061aa6fc267709f.setContent(html_0bd81308001d6db491138cefeedd1fd8);
+                var html_5693dceaa9463df74ceeffa5c6e9fc86 = $(`<div id="html_5693dceaa9463df74ceeffa5c6e9fc86" style="width: 100.0%; height: 100.0%;"><b>🏙️ ariana</b><br>Algorithm: A*</div>`)[0];
+                popup_57cbb1e3b507a0e2a0650ca27c6de9fe.setContent(html_5693dceaa9463df74ceeffa5c6e9fc86);
             
         
 
-        circle_marker_2fe63f525120b6875ca0f43ffbb8a4ff.bindPopup(popup_876c1bdafa0704014061aa6fc267709f)
+        circle_marker_b24754c47b1e6019e3302c0cef3a1af3.bindPopup(popup_57cbb1e3b507a0e2a0650ca27c6de9fe)
         ;
 
         
     
     
-            circle_marker_2fe63f525120b6875ca0f43ffbb8a4ff.bindTooltip(
+            circle_marker_b24754c47b1e6019e3302c0cef3a1af3.bindTooltip(
                 `<div>
-                     ben arous
+                     ariana
                  </div>`,
                 {
   "sticky": true,
@@ -431,32 +497,32 @@
             );
         
     
-            var circle_marker_9664c9bfe14ad2727cf2880b76a0f953 = L.circleMarker(
-                [36.4, 10.14],
+            var circle_marker_17975984758f5f19f760aba4f4b81b5a = L.circleMarker(
+                [36.80278, 10.17972],
                 {"bubblingMouseEvents": true, "color": "#00ff88", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff88", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_aee9914fbc8856596d5163d06adc1a36);
+            ).addTo(feature_group_cc7fc1e55a60b76c33c56dcf8c6e5e17);
         
     
-        var popup_efc93b7f8a3c7621b7e59bd4a1834f4e = L.popup({
+        var popup_39051fc79256b781ec6ef3934770d3fb = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_6a2db1663c38baa9469da55307ece4bc = $(`<div id="html_6a2db1663c38baa9469da55307ece4bc" style="width: 100.0%; height: 100.0%;"><b>🏙️ zaghouan</b><br>Algorithm: A*</div>`)[0];
-                popup_efc93b7f8a3c7621b7e59bd4a1834f4e.setContent(html_6a2db1663c38baa9469da55307ece4bc);
+                var html_e351b0a6554eee9bab4cfa46cb57a2d7 = $(`<div id="html_e351b0a6554eee9bab4cfa46cb57a2d7" style="width: 100.0%; height: 100.0%;"><b>🏙️ tunis</b><br>Algorithm: A*</div>`)[0];
+                popup_39051fc79256b781ec6ef3934770d3fb.setContent(html_e351b0a6554eee9bab4cfa46cb57a2d7);
             
         
 
-        circle_marker_9664c9bfe14ad2727cf2880b76a0f953.bindPopup(popup_efc93b7f8a3c7621b7e59bd4a1834f4e)
+        circle_marker_17975984758f5f19f760aba4f4b81b5a.bindPopup(popup_39051fc79256b781ec6ef3934770d3fb)
         ;
 
         
     
     
-            circle_marker_9664c9bfe14ad2727cf2880b76a0f953.bindTooltip(
+            circle_marker_17975984758f5f19f760aba4f4b81b5a.bindTooltip(
                 `<div>
-                     zaghouan
+                     tunis
                  </div>`,
                 {
   "sticky": true,
@@ -464,30 +530,78 @@
             );
         
     
-            var circle_marker_63ad08a92d9a60ee25b0c6442016095f = L.circleMarker(
+            var marker_1fa1f0f0d7ee28c1824446ff4c18fd4b = L.marker(
+                [36.247161607668616, 10.425836973245396],
+                {
+}
+            ).addTo(feature_group_cc7fc1e55a60b76c33c56dcf8c6e5e17);
+        
+    
+            var icon_ef0999d2bb44c5639709c176e9750326 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "flash",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_24142872bf8503e765af04f65266e3c5 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_277255d9667e300118aab2c680078eab = $(`<div id="html_277255d9667e300118aab2c680078eab" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: shell sidi khelifa - direction tunis<br>Type: medium<br>Power: 50.0 kW<br>Used by: A*</div>`)[0];
+                popup_24142872bf8503e765af04f65266e3c5.setContent(html_277255d9667e300118aab2c680078eab);
+            
+        
+
+        marker_1fa1f0f0d7ee28c1824446ff4c18fd4b.bindPopup(popup_24142872bf8503e765af04f65266e3c5)
+        ;
+
+        
+    
+    
+            marker_1fa1f0f0d7ee28c1824446ff4c18fd4b.bindTooltip(
+                `<div>
+                     ⚡ shell sidi khelifa - direction tunis (50.0kW)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1fa1f0f0d7ee28c1824446ff4c18fd4b.setIcon(icon_ef0999d2bb44c5639709c176e9750326);
+            
+    
+            var circle_marker_0ea2d03354224a0540cc240b6467695e = L.circleMarker(
                 [35.68, 10.1],
                 {"bubblingMouseEvents": true, "color": "#00ff88", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff88", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_aee9914fbc8856596d5163d06adc1a36);
+            ).addTo(feature_group_cc7fc1e55a60b76c33c56dcf8c6e5e17);
         
     
-        var popup_2a7cf7af19ecc518ae82a184c870d4c4 = L.popup({
+        var popup_d1ecd0369a6b545fee701875789d3a6f = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_7c4cd5e6a6b6a8b9f3d21a7dd3e4fdfe = $(`<div id="html_7c4cd5e6a6b6a8b9f3d21a7dd3e4fdfe" style="width: 100.0%; height: 100.0%;"><b>🏙️ kairouan</b><br>Algorithm: A*</div>`)[0];
-                popup_2a7cf7af19ecc518ae82a184c870d4c4.setContent(html_7c4cd5e6a6b6a8b9f3d21a7dd3e4fdfe);
+                var html_20fa586343dd60c3cbd7551d18ac692b = $(`<div id="html_20fa586343dd60c3cbd7551d18ac692b" style="width: 100.0%; height: 100.0%;"><b>🏙️ kairouan</b><br>Algorithm: A*</div>`)[0];
+                popup_d1ecd0369a6b545fee701875789d3a6f.setContent(html_20fa586343dd60c3cbd7551d18ac692b);
             
         
 
-        circle_marker_63ad08a92d9a60ee25b0c6442016095f.bindPopup(popup_2a7cf7af19ecc518ae82a184c870d4c4)
+        circle_marker_0ea2d03354224a0540cc240b6467695e.bindPopup(popup_d1ecd0369a6b545fee701875789d3a6f)
         ;
 
         
     
     
-            circle_marker_63ad08a92d9a60ee25b0c6442016095f.bindTooltip(
+            circle_marker_0ea2d03354224a0540cc240b6467695e.bindTooltip(
                 `<div>
                      kairouan
                  </div>`,
@@ -497,14 +611,14 @@
             );
         
     
-            var marker_ea41076b13e6677264ec66248491a8ab = L.marker(
+            var marker_c1ad9bdf9a2eceed32d7e3b1de338465 = L.marker(
                 [35.04028, 9.49361],
                 {
 }
-            ).addTo(feature_group_aee9914fbc8856596d5163d06adc1a36);
+            ).addTo(feature_group_cc7fc1e55a60b76c33c56dcf8c6e5e17);
         
     
-            var icon_4a7334b0e8e4300abb73774a4dd9e37d = L.AwesomeMarkers.icon(
+            var icon_794eb09215ac74a7cc548ee492ed45a0 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "red",
   "iconColor": "white",
@@ -515,24 +629,24 @@
             );
         
     
-        var popup_cf4ab494ef8ef92a21ddfc53e063956e = L.popup({
+        var popup_19d5a2b063d67e79f7517e1e69d96df8 = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_63afeb5fe9f1c17b7592aff94d88d7d0 = $(`<div id="html_63afeb5fe9f1c17b7592aff94d88d7d0" style="width: 100.0%; height: 100.0%;"><b>🔴 GOAL</b><br>sidi bouzid</div>`)[0];
-                popup_cf4ab494ef8ef92a21ddfc53e063956e.setContent(html_63afeb5fe9f1c17b7592aff94d88d7d0);
+                var html_1ec091d5500e146c6daadfe97db1f201 = $(`<div id="html_1ec091d5500e146c6daadfe97db1f201" style="width: 100.0%; height: 100.0%;"><b>🔴 GOAL</b><br>sidi bouzid</div>`)[0];
+                popup_19d5a2b063d67e79f7517e1e69d96df8.setContent(html_1ec091d5500e146c6daadfe97db1f201);
             
         
 
-        marker_ea41076b13e6677264ec66248491a8ab.bindPopup(popup_cf4ab494ef8ef92a21ddfc53e063956e)
+        marker_c1ad9bdf9a2eceed32d7e3b1de338465.bindPopup(popup_19d5a2b063d67e79f7517e1e69d96df8)
         ;
 
         
     
     
-            marker_ea41076b13e6677264ec66248491a8ab.bindTooltip(
+            marker_c1ad9bdf9a2eceed32d7e3b1de338465.bindTooltip(
                 `<div>
                      GOAL: sidi bouzid
                  </div>`,
@@ -542,25 +656,25 @@
             );
         
     
-                marker_ea41076b13e6677264ec66248491a8ab.setIcon(icon_4a7334b0e8e4300abb73774a4dd9e37d);
+                marker_c1ad9bdf9a2eceed32d7e3b1de338465.setIcon(icon_794eb09215ac74a7cc548ee492ed45a0);
             
     
-            feature_group_aee9914fbc8856596d5163d06adc1a36.addTo(map_53a78a36e9bed2bc9b4c8da3a390031b);
+            feature_group_cc7fc1e55a60b76c33c56dcf8c6e5e17.addTo(map_7ba3fdda999850e3aca12e63a7d46cfd);
         
     
-            var feature_group_8041d9d997ed5f5bc7a1782ac27649c0 = L.featureGroup(
+            var feature_group_39c35762ec7ff04a03f4c18576c0649d = L.featureGroup(
                 {
 }
             );
         
     
-            var poly_line_8f3f893623dde2b8db917f6960e2e718 = L.polyline(
-                [[36.80278, 10.17972], [35.9032998695984, 10.544724586897246], [35.68, 10.1], [35.04028, 9.49361]],
+            var poly_line_a1fbab2c322c0b37ecb7e3b4c35da63c = L.polyline(
+                [[37.29, 9.87], [36.80778, 10.10111], [36.4, 10.14], [36.247161607668616, 10.425836973245396], [35.68, 10.1], [35.04028, 9.49361]],
                 {"bubblingMouseEvents": true, "color": "#ff6600", "dashArray": "8 4", "dashOffset": null, "fill": false, "fillColor": "#ff6600", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 6}
-            ).addTo(feature_group_8041d9d997ed5f5bc7a1782ac27649c0);
+            ).addTo(feature_group_39c35762ec7ff04a03f4c18576c0649d);
         
     
-            poly_line_8f3f893623dde2b8db917f6960e2e718.bindTooltip(
+            poly_line_a1fbab2c322c0b37ecb7e3b4c35da63c.bindTooltip(
                 `<div>
                      GBFS route
                  </div>`,
@@ -570,14 +684,14 @@
             );
         
     
-            var marker_27d8b255f6a406b05357b0dc7ca72e71 = L.marker(
-                [36.80278, 10.17972],
+            var marker_e0fe884754f4cd2e75140f80bacd8843 = L.marker(
+                [37.29, 9.87],
                 {
 }
-            ).addTo(feature_group_8041d9d997ed5f5bc7a1782ac27649c0);
+            ).addTo(feature_group_39c35762ec7ff04a03f4c18576c0649d);
         
     
-            var icon_c72651161f5a9b6f666139398ea51a02 = L.AwesomeMarkers.icon(
+            var icon_b9cae6d05add87a1baf947d77bebf99b = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -588,26 +702,26 @@
             );
         
     
-        var popup_a67b7f3c448f56771433e04b9f1c7062 = L.popup({
+        var popup_2a514cb81fbf273d72972618f6102cdf = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_8dccd33fa106796e038ef17858ac0338 = $(`<div id="html_8dccd33fa106796e038ef17858ac0338" style="width: 100.0%; height: 100.0%;"><b>🟢 START</b><br>tunis</div>`)[0];
-                popup_a67b7f3c448f56771433e04b9f1c7062.setContent(html_8dccd33fa106796e038ef17858ac0338);
+                var html_6d749b389b4a408ccfc4cec41890ef6e = $(`<div id="html_6d749b389b4a408ccfc4cec41890ef6e" style="width: 100.0%; height: 100.0%;"><b>🟢 START</b><br>bizerte</div>`)[0];
+                popup_2a514cb81fbf273d72972618f6102cdf.setContent(html_6d749b389b4a408ccfc4cec41890ef6e);
             
         
 
-        marker_27d8b255f6a406b05357b0dc7ca72e71.bindPopup(popup_a67b7f3c448f56771433e04b9f1c7062)
+        marker_e0fe884754f4cd2e75140f80bacd8843.bindPopup(popup_2a514cb81fbf273d72972618f6102cdf)
         ;
 
         
     
     
-            marker_27d8b255f6a406b05357b0dc7ca72e71.bindTooltip(
+            marker_e0fe884754f4cd2e75140f80bacd8843.bindTooltip(
                 `<div>
-                     START: tunis
+                     START: bizerte
                  </div>`,
                 {
   "sticky": true,
@@ -615,19 +729,85 @@
             );
         
     
-                marker_27d8b255f6a406b05357b0dc7ca72e71.setIcon(icon_c72651161f5a9b6f666139398ea51a02);
+                marker_e0fe884754f4cd2e75140f80bacd8843.setIcon(icon_b9cae6d05add87a1baf947d77bebf99b);
             
     
-            var marker_5f31c9326d14fe1e60682f2eff86b030 = L.marker(
-                [35.9032998695984, 10.544724586897246],
-                {
-}
-            ).addTo(feature_group_8041d9d997ed5f5bc7a1782ac27649c0);
+            var circle_marker_3b337e842d7d1e7ef6624add35b9e006 = L.circleMarker(
+                [36.80778, 10.10111],
+                {"bubblingMouseEvents": true, "color": "#ff6600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_39c35762ec7ff04a03f4c18576c0649d);
         
     
-            var icon_50ef5645c09bdd9e322ec0149e296246 = L.AwesomeMarkers.icon(
+        var popup_d9fe19e62fda3f29b8708e9109973544 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_618c469cf1a3c15cdac3a6822bacf4ff = $(`<div id="html_618c469cf1a3c15cdac3a6822bacf4ff" style="width: 100.0%; height: 100.0%;"><b>🏙️ manouba</b><br>Algorithm: GBFS</div>`)[0];
+                popup_d9fe19e62fda3f29b8708e9109973544.setContent(html_618c469cf1a3c15cdac3a6822bacf4ff);
+            
+        
+
+        circle_marker_3b337e842d7d1e7ef6624add35b9e006.bindPopup(popup_d9fe19e62fda3f29b8708e9109973544)
+        ;
+
+        
+    
+    
+            circle_marker_3b337e842d7d1e7ef6624add35b9e006.bindTooltip(
+                `<div>
+                     manouba
+                 </div>`,
                 {
-  "markerColor": "red",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9bca18791bf3f9f01b648e06886ed2c9 = L.circleMarker(
+                [36.4, 10.14],
+                {"bubblingMouseEvents": true, "color": "#ff6600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_39c35762ec7ff04a03f4c18576c0649d);
+        
+    
+        var popup_107cf32d3eba843964c08d60fb9ed828 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_90b3bc6c439815e67c82215fa8cefcc1 = $(`<div id="html_90b3bc6c439815e67c82215fa8cefcc1" style="width: 100.0%; height: 100.0%;"><b>🏙️ zaghouan</b><br>Algorithm: GBFS</div>`)[0];
+                popup_107cf32d3eba843964c08d60fb9ed828.setContent(html_90b3bc6c439815e67c82215fa8cefcc1);
+            
+        
+
+        circle_marker_9bca18791bf3f9f01b648e06886ed2c9.bindPopup(popup_107cf32d3eba843964c08d60fb9ed828)
+        ;
+
+        
+    
+    
+            circle_marker_9bca18791bf3f9f01b648e06886ed2c9.bindTooltip(
+                `<div>
+                     zaghouan
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_9d43e35fbf477575e6819e3e8df5cb89 = L.marker(
+                [36.247161607668616, 10.425836973245396],
+                {
+}
+            ).addTo(feature_group_39c35762ec7ff04a03f4c18576c0649d);
+        
+    
+            var icon_fbc72612cf67c775db7d55e3d3b6345d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
   "iconColor": "white",
   "icon": "flash",
   "prefix": "glyphicon",
@@ -636,26 +816,26 @@
             );
         
     
-        var popup_7e783701da5055b2b14f27c7042f42dd = L.popup({
+        var popup_2afc3584239843dbf60a40a905690263 = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_b2c4fc49a846bd65069177f804ce00c1 = $(`<div id="html_b2c4fc49a846bd65069177f804ce00c1" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: mall of sousse<br>Type: slow<br>Power: 22.0 kW<br>Used by: GBFS</div>`)[0];
-                popup_7e783701da5055b2b14f27c7042f42dd.setContent(html_b2c4fc49a846bd65069177f804ce00c1);
+                var html_1dc5fd9039cb49a7d134f6f318ba4bfb = $(`<div id="html_1dc5fd9039cb49a7d134f6f318ba4bfb" style="width: 100.0%; height: 100.0%;"><b>⚡ CHARGER</b><br>Name: shell sidi khelifa - direction tunis<br>Type: medium<br>Power: 50.0 kW<br>Used by: GBFS</div>`)[0];
+                popup_2afc3584239843dbf60a40a905690263.setContent(html_1dc5fd9039cb49a7d134f6f318ba4bfb);
             
         
 
-        marker_5f31c9326d14fe1e60682f2eff86b030.bindPopup(popup_7e783701da5055b2b14f27c7042f42dd)
+        marker_9d43e35fbf477575e6819e3e8df5cb89.bindPopup(popup_2afc3584239843dbf60a40a905690263)
         ;
 
         
     
     
-            marker_5f31c9326d14fe1e60682f2eff86b030.bindTooltip(
+            marker_9d43e35fbf477575e6819e3e8df5cb89.bindTooltip(
                 `<div>
-                     ⚡ mall of sousse (22.0kW)
+                     ⚡ shell sidi khelifa - direction tunis (50.0kW)
                  </div>`,
                 {
   "sticky": true,
@@ -663,33 +843,33 @@
             );
         
     
-                marker_5f31c9326d14fe1e60682f2eff86b030.setIcon(icon_50ef5645c09bdd9e322ec0149e296246);
+                marker_9d43e35fbf477575e6819e3e8df5cb89.setIcon(icon_fbc72612cf67c775db7d55e3d3b6345d);
             
     
-            var circle_marker_033fba53c5afce76b00f165805364ee9 = L.circleMarker(
+            var circle_marker_2b4bf9796856251f09e0bdd4cb21184d = L.circleMarker(
                 [35.68, 10.1],
                 {"bubblingMouseEvents": true, "color": "#ff6600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff6600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_8041d9d997ed5f5bc7a1782ac27649c0);
+            ).addTo(feature_group_39c35762ec7ff04a03f4c18576c0649d);
         
     
-        var popup_ac9f511b1f24e1a6dc19b012f3c0ea88 = L.popup({
+        var popup_7368b1654cac74e0a277745152aae561 = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_f8b7094593121d66be90a345508e57c0 = $(`<div id="html_f8b7094593121d66be90a345508e57c0" style="width: 100.0%; height: 100.0%;"><b>🏙️ kairouan</b><br>Algorithm: GBFS</div>`)[0];
-                popup_ac9f511b1f24e1a6dc19b012f3c0ea88.setContent(html_f8b7094593121d66be90a345508e57c0);
+                var html_7d16c67fface22b241d7c0d9255d6890 = $(`<div id="html_7d16c67fface22b241d7c0d9255d6890" style="width: 100.0%; height: 100.0%;"><b>🏙️ kairouan</b><br>Algorithm: GBFS</div>`)[0];
+                popup_7368b1654cac74e0a277745152aae561.setContent(html_7d16c67fface22b241d7c0d9255d6890);
             
         
 
-        circle_marker_033fba53c5afce76b00f165805364ee9.bindPopup(popup_ac9f511b1f24e1a6dc19b012f3c0ea88)
+        circle_marker_2b4bf9796856251f09e0bdd4cb21184d.bindPopup(popup_7368b1654cac74e0a277745152aae561)
         ;
 
         
     
     
-            circle_marker_033fba53c5afce76b00f165805364ee9.bindTooltip(
+            circle_marker_2b4bf9796856251f09e0bdd4cb21184d.bindTooltip(
                 `<div>
                      kairouan
                  </div>`,
@@ -699,14 +879,14 @@
             );
         
     
-            var marker_9ba10a20c6a50837b2169c05cf1c2ff9 = L.marker(
+            var marker_96e8afb8a2dcbed743ca79db7be9860c = L.marker(
                 [35.04028, 9.49361],
                 {
 }
-            ).addTo(feature_group_8041d9d997ed5f5bc7a1782ac27649c0);
+            ).addTo(feature_group_39c35762ec7ff04a03f4c18576c0649d);
         
     
-            var icon_25cf520e099b23f6b8eecf53d7970d4c = L.AwesomeMarkers.icon(
+            var icon_74794bb17bc7e0d9916deb29f77f3629 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "red",
   "iconColor": "white",
@@ -717,24 +897,24 @@
             );
         
     
-        var popup_940ec87668f1865b660268dd51a08575 = L.popup({
+        var popup_6c58df87e08aa60bdefec4f47078e6a9 = L.popup({
   "maxWidth": 200,
 });
 
         
             
-                var html_b24816221924e64747e78fffc60801ad = $(`<div id="html_b24816221924e64747e78fffc60801ad" style="width: 100.0%; height: 100.0%;"><b>🔴 GOAL</b><br>sidi bouzid</div>`)[0];
-                popup_940ec87668f1865b660268dd51a08575.setContent(html_b24816221924e64747e78fffc60801ad);
+                var html_df6e9474c993ee788ad52d3cc0e853da = $(`<div id="html_df6e9474c993ee788ad52d3cc0e853da" style="width: 100.0%; height: 100.0%;"><b>🔴 GOAL</b><br>sidi bouzid</div>`)[0];
+                popup_6c58df87e08aa60bdefec4f47078e6a9.setContent(html_df6e9474c993ee788ad52d3cc0e853da);
             
         
 
-        marker_9ba10a20c6a50837b2169c05cf1c2ff9.bindPopup(popup_940ec87668f1865b660268dd51a08575)
+        marker_96e8afb8a2dcbed743ca79db7be9860c.bindPopup(popup_6c58df87e08aa60bdefec4f47078e6a9)
         ;
 
         
     
     
-            marker_9ba10a20c6a50837b2169c05cf1c2ff9.bindTooltip(
+            marker_96e8afb8a2dcbed743ca79db7be9860c.bindTooltip(
                 `<div>
                      GOAL: sidi bouzid
                  </div>`,
@@ -744,31 +924,31 @@
             );
         
     
-                marker_9ba10a20c6a50837b2169c05cf1c2ff9.setIcon(icon_25cf520e099b23f6b8eecf53d7970d4c);
+                marker_96e8afb8a2dcbed743ca79db7be9860c.setIcon(icon_74794bb17bc7e0d9916deb29f77f3629);
             
     
-            feature_group_8041d9d997ed5f5bc7a1782ac27649c0.addTo(map_53a78a36e9bed2bc9b4c8da3a390031b);
+            feature_group_39c35762ec7ff04a03f4c18576c0649d.addTo(map_7ba3fdda999850e3aca12e63a7d46cfd);
         
     
-            var layer_control_dce33558d73f0d66cd3965799083173a_layers = {
+            var layer_control_97e918e220d7bef84d2b79ce2da54616_layers = {
                 base_layers : {
-                    "cartodbdarkmatter" : tile_layer_de13675deaeb1da24f375e9e030cef36,
+                    "cartodbdarkmatter" : tile_layer_fbe4b3e9b7c2e851df4e8072e1585d1e,
                 },
                 overlays :  {
-                    "\ud83d\udd35 BFS route" : feature_group_e0a4eb75528abed2bec9858a986adc25,
-                    "\ud83d\udd35 A* route" : feature_group_aee9914fbc8856596d5163d06adc1a36,
-                    "\ud83d\udd35 GBFS route" : feature_group_8041d9d997ed5f5bc7a1782ac27649c0,
+                    "\ud83d\udd35 BFS route" : feature_group_3ed228c46c0b4806b875f5e9f9847e20,
+                    "\ud83d\udd35 A* route" : feature_group_cc7fc1e55a60b76c33c56dcf8c6e5e17,
+                    "\ud83d\udd35 GBFS route" : feature_group_39c35762ec7ff04a03f4c18576c0649d,
                 },
             };
-            let layer_control_dce33558d73f0d66cd3965799083173a = L.control.layers(
-                layer_control_dce33558d73f0d66cd3965799083173a_layers.base_layers,
-                layer_control_dce33558d73f0d66cd3965799083173a_layers.overlays,
+            let layer_control_97e918e220d7bef84d2b79ce2da54616 = L.control.layers(
+                layer_control_97e918e220d7bef84d2b79ce2da54616_layers.base_layers,
+                layer_control_97e918e220d7bef84d2b79ce2da54616_layers.overlays,
                 {
   "position": "topright",
   "collapsed": false,
   "autoZIndex": true,
 }
-            ).addTo(map_53a78a36e9bed2bc9b4c8da3a390031b);
+            ).addTo(map_7ba3fdda999850e3aca12e63a7d46cfd);
 
         
 </script>
